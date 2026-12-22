@@ -1,0 +1,364 @@
+{
+  "corner_radius_mm": 2.85,
+  "cover_approach_offsets_mm": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    9,
+    13
+  ],
+  "description": "Nominal rigid-body samples on the two trimmed A02 paddles and the axisymmetric A10 roller. The middle switch and both paddle pivots are displacement inputs. No physical, force, wear, moulding or tolerance validation.",
+  "diameter_mm": 20,
+  "engineering_target": "A total one-sided allowance of 0.20 mm leaves about 0.11 mm at the tightest sampled pose. Confirm with actual parts, tolerance stack and user trials.",
+  "front_y_mm": -40.55,
+  "length_mm": 17.2,
+  "local_neighbours": [
+    "A01",
+    "E21_SW3_Nylon0",
+    "E21_SW3_Stud2",
+    "E21_SW3_Lid3",
+    "E21_SW3_Contacts5",
+    "E21_RE1_Spring_tabs5",
+    "K03",
+    "W7"
+  ],
+  "minimum": {
+    "gap_mm": 0.308519,
+    "key": "SW2",
+    "paddle_at_switch_mm": 0.0,
+    "stem_travel_mm": 0.4
+  },
+  "nominal_side_gap_mm": 0.52,
+  "pose_n": 50,
+  "production_model_slice": [
+    {
+      "gap_mm": 0.52,
+      "stem_mm": 0
+    },
+    {
+      "gap_mm": 0.41357,
+      "stem_mm": 0.2
+    },
+    {
+      "gap_mm": 0.360872,
+      "stem_mm": 0.3
+    },
+    {
+      "gap_mm": 0.308519,
+      "stem_mm": 0.4
+    }
+  ],
+  "radial_wall_up_to_shoulder_mm": 1.25,
+  "rear_y_mm": -23.35,
+  "relief_radius_mm": 6.2,
+  "samples": [
+    {
+      "gap_mm": 0.52,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.0,
+      "stem_travel_mm": 0.0
+    },
+    {
+      "gap_mm": 0.52,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.14,
+      "stem_travel_mm": 0.0
+    },
+    {
+      "gap_mm": 0.469251,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.27,
+      "stem_travel_mm": 0.0
+    },
+    {
+      "gap_mm": 0.390088,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.425,
+      "stem_travel_mm": 0.0
+    },
+    {
+      "gap_mm": 0.327417,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.55,
+      "stem_travel_mm": 0.0
+    },
+    {
+      "gap_mm": 0.466613,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.0,
+      "stem_travel_mm": 0.1
+    },
+    {
+      "gap_mm": 0.466613,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.14,
+      "stem_travel_mm": 0.1
+    },
+    {
+      "gap_mm": 0.466613,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.27,
+      "stem_travel_mm": 0.1
+    },
+    {
+      "gap_mm": 0.39347,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.425,
+      "stem_travel_mm": 0.1
+    },
+    {
+      "gap_mm": 0.330165,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.55,
+      "stem_travel_mm": 0.1
+    },
+    {
+      "gap_mm": 0.41357,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.0,
+      "stem_travel_mm": 0.2
+    },
+    {
+      "gap_mm": 0.41357,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.14,
+      "stem_travel_mm": 0.2
+    },
+    {
+      "gap_mm": 0.41357,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.27,
+      "stem_travel_mm": 0.2
+    },
+    {
+      "gap_mm": 0.397089,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.425,
+      "stem_travel_mm": 0.2
+    },
+    {
+      "gap_mm": 0.333151,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.55,
+      "stem_travel_mm": 0.2
+    },
+    {
+      "gap_mm": 0.360872,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.0,
+      "stem_travel_mm": 0.3
+    },
+    {
+      "gap_mm": 0.360872,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.14,
+      "stem_travel_mm": 0.3
+    },
+    {
+      "gap_mm": 0.360872,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.27,
+      "stem_travel_mm": 0.3
+    },
+    {
+      "gap_mm": 0.360872,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.425,
+      "stem_travel_mm": 0.3
+    },
+    {
+      "gap_mm": 0.33638,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.55,
+      "stem_travel_mm": 0.3
+    },
+    {
+      "gap_mm": 0.308519,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.0,
+      "stem_travel_mm": 0.4
+    },
+    {
+      "gap_mm": 0.308519,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.14,
+      "stem_travel_mm": 0.4
+    },
+    {
+      "gap_mm": 0.308519,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.27,
+      "stem_travel_mm": 0.4
+    },
+    {
+      "gap_mm": 0.308519,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.425,
+      "stem_travel_mm": 0.4
+    },
+    {
+      "gap_mm": 0.308521,
+      "key": "SW2",
+      "paddle_at_switch_mm": 0.55,
+      "stem_travel_mm": 0.4
+    },
+    {
+      "gap_mm": 0.52,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.0,
+      "stem_travel_mm": 0.0
+    },
+    {
+      "gap_mm": 0.52,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.14,
+      "stem_travel_mm": 0.0
+    },
+    {
+      "gap_mm": 0.469248,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.27,
+      "stem_travel_mm": 0.0
+    },
+    {
+      "gap_mm": 0.390085,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.425,
+      "stem_travel_mm": 0.0
+    },
+    {
+      "gap_mm": 0.327415,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.55,
+      "stem_travel_mm": 0.0
+    },
+    {
+      "gap_mm": 0.540964,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.0,
+      "stem_travel_mm": 0.1
+    },
+    {
+      "gap_mm": 0.539558,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.14,
+      "stem_travel_mm": 0.1
+    },
+    {
+      "gap_mm": 0.472614,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.27,
+      "stem_travel_mm": 0.1
+    },
+    {
+      "gap_mm": 0.392818,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.425,
+      "stem_travel_mm": 0.1
+    },
+    {
+      "gap_mm": 0.32963,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.55,
+      "stem_travel_mm": 0.1
+    },
+    {
+      "gap_mm": 0.562074,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.0,
+      "stem_travel_mm": 0.2
+    },
+    {
+      "gap_mm": 0.544801,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.14,
+      "stem_travel_mm": 0.2
+    },
+    {
+      "gap_mm": 0.476143,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.27,
+      "stem_travel_mm": 0.2
+    },
+    {
+      "gap_mm": 0.395714,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.425,
+      "stem_travel_mm": 0.2
+    },
+    {
+      "gap_mm": 0.332009,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.55,
+      "stem_travel_mm": 0.2
+    },
+    {
+      "gap_mm": 0.583327,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.0,
+      "stem_travel_mm": 0.3
+    },
+    {
+      "gap_mm": 0.54902,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.14,
+      "stem_travel_mm": 0.3
+    },
+    {
+      "gap_mm": 0.479837,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.27,
+      "stem_travel_mm": 0.3
+    },
+    {
+      "gap_mm": 0.398774,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.425,
+      "stem_travel_mm": 0.3
+    },
+    {
+      "gap_mm": 0.334553,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.55,
+      "stem_travel_mm": 0.3
+    },
+    {
+      "gap_mm": 0.604723,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.0,
+      "stem_travel_mm": 0.4
+    },
+    {
+      "gap_mm": 0.553403,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.14,
+      "stem_travel_mm": 0.4
+    },
+    {
+      "gap_mm": 0.483696,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.27,
+      "stem_travel_mm": 0.4
+    },
+    {
+      "gap_mm": 0.402,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.425,
+      "stem_travel_mm": 0.4
+    },
+    {
+      "gap_mm": 0.337262,
+      "key": "SW1",
+      "paddle_at_switch_mm": 0.55,
+      "stem_travel_mm": 0.4
+    }
+  ],
+  "shoulders_mm": 2.55,
+  "split_blend_mm": 0.2,
+  "top_roll_mm": 0.36,
+  "units": "mm",
+  "width_mm": 7.64,
+  "width_of_wheel_mm": 6.6
+}

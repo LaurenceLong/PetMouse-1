@@ -1,0 +1,185 @@
+{
+  "estimate": "Quasi-static on a horizontal desk, symmetric contact, no added ballast. Force values for each axle pair. No inertia, transient torque, bearing drag, table compliance or left-right mismatch.",
+  "foot_mu": 0.2,
+  "rolling_coefficient": 0.035,
+  "tire_mu": 0.4,
+  "track_mm": 51.1,
+  "radius_mm": 9.45,
+  "axle_y": 0.77,
+  "front_row_y": -25.4,
+  "rear_row_y": 31.9,
+  "spring": {
+    "count": 4,
+    "wire_mm": 0.16,
+    "mean_d_mm": 2.36,
+    "free_length_mm": 6.78,
+    "active_turns": 9,
+    "k_N_mm": 0.05055,
+    "park_mm": 3.2,
+    "contact_mm": 4.0
+  },
+  "cam_peak_ideal_mNm": 0.4132751872466395,
+  "first_touch_deg": 117.03569178941231,
+  "cases": {
+    "Level, nominal": {
+      "contact_mm": 0.8,
+      "stroke_remaining_mm": 0.30000000000000004,
+      "load_per_spring_N": 0.14052900000000002,
+      "pair_N": 0.6927665214775971,
+      "front_N": 0.2245567722606216,
+      "rear_N": 0.15712472481838607,
+      "valid": true,
+      "wheel_fraction": 0.6447650416892646,
+      "drag_mNm": 2.811046966921653,
+      "start_mNm": 0.6344174149063756,
+      "straight_mNm": 0.47525527822901986,
+      "required_tire_mu": 0.19381455627018676,
+      "traction_margin": 2.0638284744845525,
+      "balanced_traction": true
+    },
+    "Feet minus 0.20": {
+      "contact_mm": 0.6000000000000001,
+      "stroke_remaining_mm": 0.5,
+      "load_per_spring_N": 0.15063900000000002,
+      "pair_N": 0.7332065214775971,
+      "front_N": 0.2025864895381085,
+      "rear_N": 0.13865500754089913,
+      "valid": true,
+      "wheel_fraction": 0.682402972330457,
+      "drag_mNm": 2.5120455862553785,
+      "start_mNm": 0.5858104040297357,
+      "straight_mNm": 0.4437272432290198,
+      "required_tire_mu": 0.16909429234213294,
+      "traction_margin": 2.365544066920186,
+      "balanced_traction": true
+    },
+    "Front minus 0.20": {
+      "contact_mm": 0.6913438045375219,
+      "stroke_remaining_mm": 0.4086561954624782,
+      "load_per_spring_N": 0.1460215706806283,
+      "pair_N": 0.7147368042001101,
+      "front_N": 0.2126207355913052,
+      "rear_N": 0.14709047876518946,
+      "valid": true,
+      "wheel_fraction": 0.6652130134320275,
+      "drag_mNm": 2.648605204615526,
+      "start_mNm": 0.6080101505330809,
+      "straight_mNm": 0.45812669656148064,
+      "required_tire_mu": 0.18003745739976038,
+      "traction_margin": 2.221759881399727,
+      "balanced_traction": true
+    },
+    "Rear minus 0.20": {
+      "contact_mm": 0.7086561954624783,
+      "stroke_remaining_mm": 0.3913438045375218,
+      "load_per_spring_N": 0.14514642931937174,
+      "pair_N": 0.7112362387550839,
+      "front_N": 0.214522526207425,
+      "rear_N": 0.14868925359409585,
+      "valid": true,
+      "wheel_fraction": 0.661955000587694,
+      "drag_mNm": 2.6744873485615077,
+      "start_mNm": 0.6122176684030309,
+      "straight_mNm": 0.4608558248965592,
+      "required_tire_mu": 0.18217558365345346,
+      "traction_margin": 2.1956839219514,
+      "balanced_traction": true
+    },
+    "Tread minus 0.10": {
+      "contact_mm": 0.9,
+      "stroke_remaining_mm": 0.20000000000000007,
+      "load_per_spring_N": 0.135474,
+      "pair_N": 0.672546521477597,
+      "front_N": 0.23554191362187823,
+      "rear_N": 0.16635958345712956,
+      "valid": true,
+      "wheel_fraction": 0.6259460763686684,
+      "drag_mNm": 2.9605476572547915,
+      "start_mNm": 0.6517503285950164,
+      "straight_mNm": 0.4858233243456441,
+      "required_tire_mu": 0.20728950420752462,
+      "traction_margin": 1.9296683714364349,
+      "balanced_traction": true
+    },
+    "Feet plus 0.05 and tread minus 0.10": {
+      "contact_mm": 0.9500000000000001,
+      "stroke_remaining_mm": 0.15000000000000002,
+      "load_per_spring_N": 0.13294650000000002,
+      "pair_N": 0.6624365214775971,
+      "front_N": 0.2410344843025064,
+      "rear_N": 0.17097701277650124,
+      "valid": true,
+      "wheel_fraction": 0.6165365937083704,
+      "drag_mNm": 3.035298002421359,
+      "start_mNm": 0.6637734913383121,
+      "straight_mNm": 0.493621925595644,
+      "required_tire_mu": 0.21433545691920403,
+      "traction_margin": 1.8662334536221143,
+      "balanced_traction": true
+    },
+    "No remaining travel": {
+      "contact_mm": 1.1,
+      "stroke_remaining_mm": 0.0,
+      "load_per_spring_N": 0.125364,
+      "pair_N": 0.6321065214775969,
+      "front_N": 0.2575121963443913,
+      "rear_N": 0.1848293007346165,
+      "valid": false,
+      "wheel_fraction": 0.588308145727476,
+      "drag_mNm": 3.259549037921067,
+      "start_mNm": null,
+      "straight_mNm": null,
+      "required_tire_mu": null,
+      "traction_margin": null,
+      "balanced_traction": false
+    },
+    "High drag, low grip": {
+      "contact_mm": 0.8,
+      "stroke_remaining_mm": 0.30000000000000004,
+      "load_per_spring_N": 0.14052900000000002,
+      "pair_N": 0.6927665214775971,
+      "front_N": 0.2245567722606216,
+      "rear_N": 0.15712472481838607,
+      "valid": true,
+      "wheel_fraction": 0.6447650416892646,
+      "drag_mNm": 4.9193321921128925,
+      "start_mNm": 1.024305778469139,
+      "straight_mNm": 0.7457720392837665,
+      "required_tire_mu": 0.31292547347282684,
+      "traction_margin": 0.7989122688719331,
+      "balanced_traction": false
+    }
+  },
+  "corner_screen": {
+    "points": 64,
+    "physical_corners": 64,
+    "traction_at_nominal_friction": 64,
+    "extrema": {
+      "start_mNm": [
+        0.5248470227140273,
+        0.7095198012927455
+      ],
+      "front_N": [
+        0.1740312339098362,
+        0.26124103249622377
+      ],
+      "rear_N": [
+        0.11464951316917138,
+        0.187964014582784
+      ],
+      "traction_margin": [
+        1.6514061008786067,
+        2.841563763765673
+      ],
+      "contact_mm": [
+        0.47500000000000003,
+        1.0050000000000001
+      ]
+    },
+    "varied": "At estimated mass. Front/rear foot wear [−.04,.20], tyre wear [−.04,.08], ride datum bias ±.085 mm, force trim ±.006 N, spring rate ±5%."
+  },
+  "wheel_speed_no_load_mm_s": 104.89777870336319,
+  "shaft_torque_0714": null,
+  "required_traction_N": 0.06713411797951065,
+  "torque_note": "No rated 0714 torque on selected item. Verify output on a dynamometer and a loaded sample. The larger radius increases the torque needed for the same contact force."
+}

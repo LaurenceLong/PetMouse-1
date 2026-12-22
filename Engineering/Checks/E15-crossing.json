@@ -1,0 +1,212 @@
+{
+  "station_Y": 0.0,
+  "pcb_width": 20.7,
+  "min_web_mm": 13.56,
+  "min_web_at_Y": 9.35,
+  "sampled_Y": 1879,
+  "web_method": "Section containing X=0 at CAD arc polygon vertices, drill edges and endpoints, Y -7.5 to 16.65 mm. Includes via drill holes.",
+  "segments": 2667,
+  "tracks": 17,
+  "count_by_layer": {
+    "In2": 2,
+    "B": 6,
+    "F": 3,
+    "In3": 6
+  },
+  "ground_planes": {
+    "In1": 20.099,
+    "In4": 20.099
+  },
+  "spans": {
+    "F": {
+      "ESP_RX": [
+        3.51,
+        3.69
+      ],
+      "DRIVE": [
+        -5.14,
+        -4.96
+      ],
+      "ESP_TX": [
+        5.26,
+        5.44
+      ],
+      "GND1": [
+        -10.0495,
+        -5.3955
+      ],
+      "GND2": [
+        5.6955,
+        10.0495
+      ]
+    },
+    "In1": {
+      "GND": [
+        -10.0495,
+        10.0495
+      ]
+    },
+    "In2": {
+      "3V3": [
+        -7.78,
+        -0.1
+      ],
+      "VM": [
+        0.25,
+        7.95
+      ]
+    },
+    "In3": {
+      "BUS": [
+        -7.72,
+        -3.3805
+      ],
+      "AON33": [
+        3.5005,
+        7.78
+      ],
+      "T1": [
+        -1.41,
+        -1.23
+      ],
+      "T2": [
+        -3.21,
+        -3.03
+      ],
+      "IR3_GATE": [
+        1.43,
+        1.61
+      ],
+      "IR4_GATE": [
+        3.15,
+        3.33
+      ]
+    },
+    "In4": {
+      "GND": [
+        -10.0495,
+        10.0495
+      ]
+    },
+    "B": {
+      "D+": [
+        -0.78,
+        -0.62
+      ],
+      "D-": [
+        -0.43,
+        -0.27
+      ],
+      "STATUS_A": [
+        -4.91,
+        -4.73
+      ],
+      "M_ADC": [
+        3.55,
+        3.73
+      ],
+      "IR3": [
+        1.59,
+        1.77
+      ],
+      "IR4": [
+        5.76,
+        5.94
+      ],
+      "GND1": [
+        -10.0495,
+        -5.2155
+      ],
+      "GND2": [
+        6.2455,
+        10.0495
+      ]
+    }
+  },
+  "CAM_SHA256": {
+    "F": "876c56d513eabaa1a333ab0fa763ea788846f6badd418f710802a1d1c829cabf",
+    "In1": "a6794bc0f3544d0d5d19744786dac14441bd0583a8b476385f3a1901893eefe4",
+    "In2": "60dcd5d624300468dcbd828d63f7baa2c4eef5aed7f3553914cca4690d0aa557",
+    "In3": "666a54239d16f8b7ad04abfe1bb84c5f5b05a51cacbe30a623551464b7c01920",
+    "In4": "698fffdd983644d3293fe4b2481c8f97c45c1daf851c2642c0e05ac454d41736",
+    "B": "519b678132c2a72e32923766a6be91a1562ba819477bcc51db54c487f4b1e3a1"
+  },
+  "copper_for_mass": [
+    [
+      "F",
+      3077.41385,
+      0.035,
+      -0.724118,
+      -4.004058,
+      7.3725
+    ],
+    [
+      "In1",
+      4110.58557,
+      0.018,
+      -0.3625,
+      -4.576115,
+      7.246
+    ],
+    [
+      "In2",
+      2079.45439,
+      0.018,
+      -2.814073,
+      9.050685,
+      7.048
+    ],
+    [
+      "In3",
+      1082.19382,
+      0.018,
+      -3.857481,
+      -18.875356,
+      6.152
+    ],
+    [
+      "In4",
+      4110.58557,
+      0.018,
+      -0.3625,
+      -4.576115,
+      5.954
+    ],
+    [
+      "B",
+      2988.3568,
+      0.035,
+      -0.749856,
+      -6.456906,
+      5.8275
+    ]
+  ],
+  "ground_test_xy": [
+    -5.8,
+    -7.5,
+    6.42,
+    16.65
+  ],
+  "actual_signal_limits_x": [
+    -5.14,
+    5.9399999999999995
+  ],
+  "closest_route_to_edge": 4.41,
+  "min_different_copper_gap": 0.1705,
+  "via_count": 566,
+  "moved_ground_vias": 12,
+  "camera_ready_check": "KiCad 10.0.9 export for geometry analysis only. CAM files are retained outside the review package.",
+  "geometry_equivalence": {
+    "board_sha256": "b5d7f697557253c82e88ff575733feb4ccf2d7ca883f541dc09082fb69f0d7d9",
+    "normalization": "Strip the two timestamp lines and use LF. Copper and edge plots exactly match those used for the connectivity calculation.",
+    "layers_sha256": {
+      "F": "e896591f1f857894fd0db44dc09167654f2974b1f157da67b27493eeab337def",
+      "In1": "47b315e22d32c061b0a2a319165bb06e103bfca4fe897a214bd3ded236495fc3",
+      "In2": "ab41c769b69eed87e4e8afc097a46bd1e3af613b3722e69611f8e4e3d67e3967",
+      "In3": "87bb91e6a3b9a696c3f54ef142ec6d9c9f9c1f8fe3cf3a86ef46b5e3fbdd3049",
+      "In4": "a8ed9e606fee6746e63b65c8cdd8af2dde3e8a946082108622dcb0702ba115d0",
+      "B": "af42e798c426db56b86180ea4b50afccf78aab892d329d7fb4a723eb5eb1ee6f",
+      "Edge": "3866718fd11e83b458af86d60e65e3d380b511b0e13db81f015443be2b40e714"
+    }
+  }
+}

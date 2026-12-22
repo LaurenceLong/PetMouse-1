@@ -1,0 +1,24 @@
+{
+ "file": "PM1-Drive.step",
+ "sha256": "9ae65e023dc75ae8fbed8aab3534b4f46f1962bd01eb4bf5654ba87874348474",
+ "source_solids": 36,
+ "step_solids": 36,
+ "source_bbox": [
+  -28.53,
+  -22.27,
+  0.8,
+  28.53,
+  18.3,
+  35.48085
+ ],
+ "step_bbox": [
+  -28.53,
+  -22.27,
+  0.8,
+  28.53,
+  18.3,
+  35.48085
+ ],
+ "valid_shape": true,
+ "invalid_solids": []
+}

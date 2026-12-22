@@ -1,0 +1,168 @@
+{
+  "PM1_crop_xyz": [
+    -18.12,
+    -65.0,
+    0.32,
+    18.12,
+    -57.75,
+    12.57
+  ],
+  "PM1_difference": {
+    "A01": {
+      "bounds": [
+        -18.12,
+        -63.0,
+        1.08,
+        18.12,
+        -57.75,
+        5.65
+      ],
+      "difference_mm3": 0,
+      "volume": 394.3384337702183
+    },
+    "A02": {
+      "bounds": [
+        -18.12,
+        -63.0,
+        5.64998,
+        18.12,
+        -58.08443,
+        12.57
+      ],
+      "difference_mm3": 0,
+      "volume": 364.5114528287407
+    },
+    "E15_W1_Gold": {
+      "bounds": [
+        -16.96,
+        -60.095,
+        7.99,
+        -12.04,
+        -60.08,
+        10.27
+      ],
+      "difference_mm3": 0,
+      "volume": 0.16730013353409678
+    },
+    "E15_W2_Gold": {
+      "bounds": [
+        12.04,
+        -60.095,
+        7.99,
+        16.96,
+        -60.08,
+        10.27
+      ],
+      "difference_mm3": 0,
+      "volume": 0.16730013353409673
+    }
+  },
+  "bounds": {
+    "case_to_other_station": [
+      0.4764499999999998,
+      0.5
+    ],
+    "collar_common": [
+      0.0,
+      0.0
+    ],
+    "delta_h": [
+      -0.1,
+      0.1
+    ],
+    "dx": [
+      -0.18,
+      0.18
+    ],
+    "front": [
+      -0.04,
+      0.2
+    ],
+    "gnd_common": [
+      0.0,
+      0.0
+    ],
+    "gnd_distance": [
+      0.0,
+      3.197442310920451e-13
+    ],
+    "horizontal_peak_margin": [
+      2.2722337273394513,
+      2.459890282665623
+    ],
+    "lid_to_cheeks": [
+      0.17450756520743635,
+      0.4700000000000184
+    ],
+    "lower_to_tongue": [
+      0.19057436548638862,
+      0.36756756756756903
+    ],
+    "offset_y": [
+      -0.025722717380055826,
+      0.028769429216801257
+    ],
+    "pad_center_z": [
+      8.684603572796405,
+      9.415237661714913
+    ],
+    "peak_x": [
+      14.492233727339451,
+      14.506838084490894
+    ],
+    "pitch_deg": [
+      -0.23998091921573017,
+      0.23998091921573017
+    ],
+    "raw_common": [
+      0.0,
+      0.0
+    ],
+    "raw_distance": [
+      0.0,
+      3.197442310920451e-13
+    ],
+    "rear": [
+      -0.04,
+      0.2
+    ],
+    "stop_common": [
+      0.0,
+      0.0
+    ],
+    "stop_to_flat": [
+      0.0,
+      1.4210854715202004e-14
+    ],
+    "stroke": [
+      0.7398804529494498,
+      0.7618699817452566
+    ],
+    "terminals_to_lid": [
+      0.07499999999976018,
+      0.07500000000033004
+    ],
+    "tip_y": [
+      -60.106869981745255,
+      -60.08488045294945
+    ],
+    "tongue_common": [
+      0.0,
+      0.0
+    ],
+    "vertical_gold_margin": [
+      0.2547523386907713,
+      0.6400000000000006
+    ]
+  },
+  "cases": 40,
+  "datum_mm": {
+    "pad_y": -60.095,
+    "pad_z": 9.13,
+    "pitch": 29.0,
+    "stroke": 0.75,
+    "tip_z": 9.030000000000001
+  },
+  "scope": "Rigid geometric mating at full insertion. Rolls, yaw, tooling tolerances, burrs, contact resistance, normal force, actual elastic behaviour and temperature are unverified. Position of gold is obtained from folded copper. Height differences refer to small relative shifts on a rigid common reference.",
+  "source": "R14 mechanical interface. PM1 coincident nose and pads verified by Boolean difference at the specified crop. Dust, time and sample stack-up excluded."
+}

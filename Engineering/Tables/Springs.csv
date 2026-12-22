@@ -1,0 +1,5 @@
+﻿Position,Centre_X_mm,Centre_Y_mm,Wire_dia_mm,Mean_dia_mm,Active_turns,Total_turns,Initial_free_mm,Stowed_mm,Contact_mm,Limit_mm,Rate_N_per_mm,Force_at_contact_N,Matching_tolerance_N
+S11-1,-8.2,-5.25,0.16,2.36,9,11,6.78,3.2,4.0,4.3,0.05055,0.140529,0.006
+S11-2,-8.2,5.25,0.16,2.36,9,11,6.78,3.2,4.0,4.3,0.05055,0.140529,0.006
+S11-3,8.2,-5.25,0.16,2.36,9,11,6.78,3.2,4.0,4.3,0.05055,0.140529,0.006
+S11-4,8.2,5.25,0.16,2.36,9,11,6.78,3.2,4.0,4.3,0.05055,0.140529,0.006

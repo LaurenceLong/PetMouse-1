@@ -1,0 +1,722 @@
+[
+  [
+    "coverage",
+    "G10_Can",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "G10_Planetary",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "G10_Output",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "K02",
+    "residual",
+    0
+  ],
+  [
+    "G10+K02",
+    "G10_body",
+    "A01#0",
+    0
+  ],
+  [
+    "G10+K02",
+    "G10_neck",
+    "A01#0",
+    0
+  ],
+  [
+    "G10+K02",
+    "G10_shaft",
+    "A01#0",
+    0
+  ],
+  [
+    "G10+K02",
+    "K02",
+    "A01#0",
+    0
+  ],
+  [
+    "coverage",
+    "G04-L_Can",
+    "residual",
+    0
+  ],
+  [
+    "insert motor upwards",
+    "G04-L_Can",
+    "K01#0",
+    0
+  ],
+  [
+    "insert motor upwards",
+    "G04-L_Case",
+    "K01#0",
+    0
+  ],
+  [
+    "coverage",
+    "G04-R_Can",
+    "residual",
+    0
+  ],
+  [
+    "insert motor upwards",
+    "G04-R_Can",
+    "K01#0",
+    0
+  ],
+  [
+    "insert motor upwards",
+    "G04-R_Case",
+    "K01#0",
+    0
+  ],
+  [
+    "lower K01",
+    "K01",
+    "guide(-8.2, -5.25)",
+    0
+  ],
+  [
+    "lower K01",
+    "K01",
+    "guide(-8.2, 5.25)",
+    0
+  ],
+  [
+    "lower K01",
+    "K01",
+    "guide(8.2, -5.25)",
+    0
+  ],
+  [
+    "lower K01",
+    "K01",
+    "guide(8.2, 5.25)",
+    0
+  ],
+  [
+    "lower K01",
+    "K01",
+    "pilot(-8.34, 9.35)",
+    0
+  ],
+  [
+    "lower K01",
+    "K01",
+    "pilot(8.34, 9.35)",
+    0
+  ],
+  [
+    "lower K01",
+    "K01",
+    "G10_Can#0",
+    0
+  ],
+  [
+    "lower K01",
+    "K01",
+    "G10_Planetary#0",
+    0
+  ],
+  [
+    "lower K04",
+    "K04-01",
+    "E15_finished#0",
+    0.0
+  ],
+  [
+    "lower K04",
+    "K04-02",
+    "E15_finished#0",
+    0.0
+  ],
+  [
+    "coverage",
+    "HousingR",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "ReverseR",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "MotorR",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "AxleR",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "FeetR",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "RimR",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "TyreR",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "HousingL",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "ReverseL",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "MotorL",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "AxleL",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "FeetL",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "RimL",
+    "residual",
+    0
+  ],
+  [
+    "coverage",
+    "TyreL",
+    "residual",
+    0
+  ],
+  [
+    "gearbox pair",
+    "R Housing",
+    "E15_finished#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "R Housing",
+    "A01#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "R Reverse",
+    "A01#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "R Motor",
+    "A01#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "R Axle",
+    "A01#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "R Feet",
+    "E15_finished#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "R Feet",
+    "A01#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "R Rim",
+    "E15_finished#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "R Rim",
+    "A01#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "R Tyre",
+    "E15_finished#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "R Tyre",
+    "A01#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "L Housing",
+    "E15_finished#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "L Housing",
+    "A01#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "L Reverse",
+    "A01#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "L Motor",
+    "A01#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "L Axle",
+    "A01#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "L Feet",
+    "E15_finished#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "L Feet",
+    "A01#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "L Rim",
+    "E15_finished#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "L Rim",
+    "A01#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "L Tyre",
+    "E15_finished#0",
+    0
+  ],
+  [
+    "gearbox pair",
+    "L Tyre",
+    "A01#0",
+    0
+  ],
+  [
+    "coverage",
+    "S11-1",
+    "residual",
+    0
+  ],
+  [
+    "guided springs",
+    "S11-1",
+    "K01#0",
+    0
+  ],
+  [
+    "guided springs",
+    "S11-1",
+    "A01#0",
+    0
+  ],
+  [
+    "coverage",
+    "S11-2",
+    "residual",
+    0
+  ],
+  [
+    "guided springs",
+    "S11-2",
+    "K01#0",
+    0
+  ],
+  [
+    "guided springs",
+    "S11-2",
+    "A01#0",
+    0
+  ],
+  [
+    "coverage",
+    "S11-3",
+    "residual",
+    0
+  ],
+  [
+    "guided springs",
+    "S11-3",
+    "K01#0",
+    0
+  ],
+  [
+    "guided springs",
+    "S11-3",
+    "A01#0",
+    0
+  ],
+  [
+    "coverage",
+    "S11-4",
+    "residual",
+    0
+  ],
+  [
+    "guided springs",
+    "S11-4",
+    "K01#0",
+    0
+  ],
+  [
+    "guided springs",
+    "S11-4",
+    "A01#0",
+    0
+  ],
+  [
+    "tray from above",
+    "K03",
+    "A01-0",
+    0
+  ],
+  [
+    "tray from above",
+    "K03",
+    "A01-1",
+    0
+  ],
+  [
+    "tray from above",
+    "K03",
+    "A01-2",
+    0
+  ],
+  [
+    "tray from above",
+    "K03",
+    "A01-3",
+    0
+  ],
+  [
+    "tray from above",
+    "K03",
+    "A01-4",
+    0
+  ],
+  [
+    "tray from above",
+    "K03",
+    "A01-5",
+    0
+  ],
+  [
+    "tray from above",
+    "K03",
+    "A01-6",
+    0
+  ],
+  [
+    "tray from above",
+    "K03",
+    "A01-7",
+    0
+  ],
+  [
+    "tray from above",
+    "K03",
+    "A10#0",
+    0.0
+  ],
+  [
+    "tray from above",
+    "K03",
+    "G04-R_Can#0",
+    0
+  ],
+  [
+    "tray from above",
+    "K03",
+    "G04-L_Can#0",
+    0
+  ],
+  [
+    "coverage",
+    "G14-3",
+    "residual",
+    0
+  ],
+  [
+    "rear screw insertion",
+    "head0",
+    "A01#0",
+    0
+  ],
+  [
+    "rear screw insertion",
+    "head0",
+    "K03#0",
+    0
+  ],
+  [
+    "rear screw insertion",
+    "shank0",
+    "K01#0",
+    0
+  ],
+  [
+    "rear screw insertion",
+    "shank0",
+    "A01#0",
+    0
+  ],
+  [
+    "rear screw insertion",
+    "shank0",
+    "K03#0",
+    0
+  ],
+  [
+    "rear bit gauge",
+    "G14-3",
+    "K03#0",
+    0
+  ],
+  [
+    "coverage",
+    "G14-4",
+    "residual",
+    0
+  ],
+  [
+    "rear screw insertion",
+    "head1",
+    "A01#0",
+    0
+  ],
+  [
+    "rear screw insertion",
+    "head1",
+    "K03#0",
+    0
+  ],
+  [
+    "rear screw insertion",
+    "shank1",
+    "K01#0",
+    0
+  ],
+  [
+    "rear screw insertion",
+    "shank1",
+    "A01#0",
+    0
+  ],
+  [
+    "rear screw insertion",
+    "shank1",
+    "K03#0",
+    0
+  ],
+  [
+    "rear bit gauge",
+    "G14-4",
+    "K03#0",
+    0
+  ],
+  [
+    "BAT1/tray",
+    "BAT1_Wrap",
+    "K03#0",
+    0
+  ],
+  [
+    "BAT1/tray",
+    "BAT1_End",
+    "K03#0",
+    0
+  ],
+  [
+    "BAT1/tray",
+    "N07-1",
+    "K03#0",
+    0
+  ],
+  [
+    "BAT1/tray",
+    "N07-2",
+    "K03#0",
+    0
+  ],
+  [
+    "BAT1/tray",
+    "N07-3",
+    "K03#0",
+    0
+  ],
+  [
+    "BAT1/tray",
+    "RT1_NTC",
+    "K03#0",
+    0
+  ],
+  [
+    "BAT1/tray",
+    "N11",
+    "K03#0",
+    0
+  ],
+  [
+    "BAT1/tray",
+    "RT1_Lead1",
+    "K03#0",
+    0
+  ],
+  [
+    "BAT1/tray",
+    "RT1_Lead2",
+    "K03#0",
+    0
+  ],
+  [
+    "coverage",
+    "K02_full",
+    "residual",
+    0
+  ],
+  [
+    "cam rotation",
+    "drum",
+    "A01#0",
+    0
+  ],
+  [
+    "cam rotation",
+    "drum",
+    "E52_Coax#0",
+    0
+  ],
+  [
+    "cam rotation",
+    "drum",
+    "W7#0",
+    0
+  ],
+  [
+    "cam rotation",
+    "drum",
+    "A02#0",
+    0
+  ],
+  [
+    "follower",
+    "K01",
+    "below pad",
+    0
+  ],
+  [
+    "coverage",
+    "follower under full stroke",
+    "residual",
+    0
+  ],
+  [
+    "D shaft and cam",
+    "G10",
+    "0.0",
+    0
+  ],
+  [
+    "D shaft and cam",
+    "G10",
+    "117.03569178941231",
+    0
+  ],
+  [
+    "D shaft and cam",
+    "G10",
+    "145.0",
+    0
+  ],
+  [
+    "D shaft and cam",
+    "G10",
+    "180.0",
+    0
+  ],
+  [
+    "D shaft and cam",
+    "G10",
+    "215.0",
+    0
+  ],
+  [
+    "D shaft and cam",
+    "G10",
+    "242.9643082105877",
+    0
+  ],
+  [
+    "D shaft and cam",
+    "G10",
+    "360.0",
+    0
+  ]
+]

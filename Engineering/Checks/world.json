@@ -1,0 +1,36 @@
+{
+  "bounds": [
+    -35.723,
+    -63.0,
+    0.0,
+    35.96356,
+    58.0,
+    42.48403
+  ],
+  "by_group": {
+    "AntennaStay": 1,
+    "Audio": 10,
+    "Camera": 11,
+    "Cells": 22,
+    "Chassis": 15,
+    "CoverWire": 6,
+    "Cowl": 7,
+    "Display": 15,
+    "DriveBase": 10,
+    "E15": 698,
+    "E21": 20,
+    "Grip": 4,
+    "Lamp": 10,
+    "Motion": 26,
+    "Plugs": 8,
+    "RF": 12,
+    "Scroll": 5,
+    "Thumb": 14
+  },
+  "file": "Tables/World.csv",
+  "members": 894,
+  "part_names": 357,
+  "sha256": "c0db3b4ed67271e6e0b6e3a465673df86369342811492b9daa4e5f21594be68e",
+  "solids": 2773,
+  "stocked_pcb_placements": 252
+}

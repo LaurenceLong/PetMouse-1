@@ -1,0 +1,18 @@
+{
+  "sha256": {
+    "dock.c": "162b28be5fa26be3d8597c9d6a421e8cb517c939e4eed19189e07724a2a3d593",
+    "dock.h": "8896ef899d90019fe833714eb3e0f3ddd7e614b8adc398c19b03d1e15f280e90",
+    "test.c": "dbaa28566309551653915173ace85f25df01bc4a0be6dacecd25587a78a4817d"
+  },
+  "scope": "Host state model. No board I/O, no switch timing or physical load validation.",
+  "language": "C11",
+  "optimization": [
+    "-O0",
+    "-O2"
+  ],
+  "exit_status": [
+    0,
+    0
+  ],
+  "result": "OK  phases=6  exchange_faults=27  status_bytes=256  valid_status=2  safe_stops=309"
+}

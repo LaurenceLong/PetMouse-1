@@ -1,0 +1,24 @@
+{
+ "file": "F02-Leaf-free.step",
+ "sha256": "7113f909b9996297231e5362ba58cc3d4979fb0687e92abe47ac501869e1853a",
+ "source_solids": 1,
+ "step_solids": 1,
+ "source_bbox": [
+  14.335,
+  -74.32,
+  8.53,
+  30.07,
+  -59.345,
+  9.53
+ ],
+ "step_bbox": [
+  14.335,
+  -74.32,
+  8.53,
+  30.07,
+  -59.345,
+  9.53
+ ],
+ "valid_shape": true,
+ "invalid_solids": []
+}

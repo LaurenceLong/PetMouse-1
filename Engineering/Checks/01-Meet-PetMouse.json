@@ -1,0 +1,28 @@
+{
+  "path": "Films/01-Meet-PetMouse.mp4",
+  "sha256": "6026ec23f43137ad17d0076565b5bc68fbff85fb0d8e585f4bd375f5a88cac4b",
+  "duration_s": 68,
+  "frames": 1632,
+  "full_decode": "OK",
+  "video": "1920 x 1080, 24 fps, H.264, BT.709",
+  "audio": "Original stereo score, AAC 48 kHz",
+  "subtitle": "English WebVTT sidecar",
+  "chapters": [
+    "PetMouse 1",
+    "Hello",
+    "Made with ChatGPT and Codex",
+    "Rear window",
+    "Under the shell",
+    "The lift",
+    "Forward",
+    "Reverse",
+    "Arc left",
+    "Arc right",
+    "Pivot",
+    "Back to the dock",
+    "Guided contact",
+    "A moment to recharge",
+    "Off we go again",
+    "Christmas wishes"
+  ]
+}

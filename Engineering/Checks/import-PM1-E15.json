@@ -1,0 +1,24 @@
+{
+ "file": "PM1-E15.step",
+ "sha256": "f652f3f1d4d5eca95232d78315051e2ab0a0bf68ece553537a617f1c41ed6a69",
+ "source_solids": 2391,
+ "step_solids": 2391,
+ "source_bbox": [
+  -27.92,
+  -62.25,
+  1.635,
+  27.92,
+  50.29,
+  14.7
+ ],
+ "step_bbox": [
+  -27.92,
+  -62.25,
+  1.635,
+  27.92,
+  50.29,
+  14.7
+ ],
+ "valid_shape": true,
+ "invalid_solids": []
+}

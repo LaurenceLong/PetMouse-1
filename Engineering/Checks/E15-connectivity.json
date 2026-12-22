@@ -1,0 +1,93 @@
+{
+  "layers": {
+    "B": {
+      "copper_shapes": {
+        "pad": 1075,
+        "line": 1094,
+        "zone": 61
+      },
+      "min_gap_under_0p6": [
+        0.11108,
+        "3V3",
+        "GND"
+      ],
+      "plated": 597
+    },
+    "F": {
+      "copper_shapes": {
+        "pad": 995,
+        "line": 1027,
+        "zone": 54
+      },
+      "min_gap_under_0p6": [
+        0.11,
+        "A+",
+        "A-"
+      ],
+      "plated": 597
+    },
+    "In1": {
+      "copper_shapes": {
+        "pad": 597,
+        "zone": 1
+      },
+      "min_gap_under_0p6": [
+        0.120108,
+        "CAM_EN",
+        "LCD_EN"
+      ],
+      "plated": 597
+    },
+    "In2": {
+      "copper_shapes": {
+        "pad": 597,
+        "line": 260,
+        "zone": 8
+      },
+      "min_gap_under_0p6": [
+        0.112293,
+        "T2",
+        "WCH_TX"
+      ],
+      "plated": 597
+    },
+    "In3": {
+      "copper_shapes": {
+        "pad": 597,
+        "line": 286,
+        "zone": 9
+      },
+      "min_gap_under_0p6": [
+        0.114559,
+        "T1",
+        "T2"
+      ],
+      "plated": 597
+    },
+    "In4": {
+      "copper_shapes": {
+        "pad": 597,
+        "zone": 1
+      },
+      "min_gap_under_0p6": [
+        0.120108,
+        "CAM_EN",
+        "LCD_EN"
+      ],
+      "plated": 597
+    }
+  },
+  "signal_nets_including_isolated_pins": 228,
+  "plated_nodes": 597,
+  "track_segments": 2667,
+  "open_nets": {},
+  "unconnected_copper": [],
+  "project": "E15",
+  "KiCad": "10.0.9",
+  "comparison": {
+    "components": 280,
+    "net_count": 228,
+    "connected_and_NC_pins": 907,
+    "same_netlist": true
+  }
+}

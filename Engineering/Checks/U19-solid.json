@@ -1,0 +1,25 @@
+{
+  "members": [
+    {
+      "item": "E15_U19_Mould0",
+      "valid": true,
+      "volume_added_mm3": 0.0,
+      "volume_removed_mm3": 0.0
+    },
+    {
+      "item": "E15_U19_Polarity1",
+      "valid": true,
+      "volume_added_mm3": 0.0,
+      "volume_removed_mm3": -1.0842021724855044e-19
+    },
+    {
+      "item": "E15_U19_Contacts2",
+      "valid": true,
+      "volume_added_mm3": 0.0,
+      "volume_removed_mm3": 0.03109200000000041
+    }
+  ],
+  "method": "Exact solid difference from the earlier SC70-3 inspection envelope. Datum and lead contact centre are unchanged. Only lead width decreases.",
+  "order_code": "TLV803EB46DCKR",
+  "package": "SC70_3_PM1_T46"
+}

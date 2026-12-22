@@ -1,0 +1,30 @@
+{
+  "mass_g": 109.56320645241797,
+  "centroid_park_mm": [
+    -0.7322339455255343,
+    -0.147083031888153,
+    14.956352033914236
+  ],
+  "axis_ranges": [
+    [
+      -1.6434550116974813,
+      0.1583625340113857
+    ],
+    [
+      -2.4518307718330115,
+      2.2976790166064944
+    ],
+    [
+      13.880954491534075,
+      16.04745878979177
+    ]
+  ],
+  "moving_equivalent_g": 13.322645498472667,
+  "stationary_g": 96.2405609539453,
+  "mass_range_g": [
+    93.39872581077063,
+    125.72768709406533
+  ],
+  "without_ballast": true,
+  "note": "Analytical mass estimate. Geometry, supplier masses and effective densities. No allowance for solder fillets, process glue, manufacturing tolerances or variations in cable slack."
+}

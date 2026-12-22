@@ -1,0 +1,246 @@
+{
+  "nets": 184,
+  "segments": 2667,
+  "vias": 566,
+  "unique_vias": 566,
+  "usb_path_centreline_mm": {
+    "A": {
+      "+": 96.724225,
+      "-": 96.724225,
+      "delta_mm": 0.0
+    },
+    "B": {
+      "+": 97.513342,
+      "-": 97.513342,
+      "delta_mm": 0.0
+    }
+  },
+  "usb_nearest_GND_via_mm": {
+    "+": 2.295931,
+    "-": 1.200666
+  },
+  "usb_note": "Includes both sides of the series resistor per route. Excludes component bodies, pads, barrel length. This is centre-line geometry, not measured delay.",
+  "routes": {
+    "D+": {
+      "etch_length_mm": 97.514078,
+      "vias": 1,
+      "layers": [
+        "B",
+        "F"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "D-": {
+      "etch_length_mm": 97.54621,
+      "vias": 1,
+      "layers": [
+        "B",
+        "F"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "DP": {
+      "etch_length_mm": 1.074264,
+      "vias": 0,
+      "layers": [
+        "B"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "DM": {
+      "etch_length_mm": 1.012132,
+      "vias": 0,
+      "layers": [
+        "B"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "RF": {
+      "etch_length_mm": 1.677648,
+      "vias": 0,
+      "layers": [
+        "B"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "ANT": {
+      "etch_length_mm": 2.105294,
+      "vias": 0,
+      "layers": [
+        "B"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "BLE_RF": {
+      "etch_length_mm": 4.835355,
+      "vias": 0,
+      "layers": [
+        "F"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "X32I": {
+      "etch_length_mm": 7.72726,
+      "vias": 0,
+      "layers": [
+        "F"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "X32O": {
+      "etch_length_mm": 7.553843,
+      "vias": 0,
+      "layers": [
+        "F"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "XCLK": {
+      "etch_length_mm": 17.031981,
+      "vias": 2,
+      "layers": [
+        "B",
+        "F"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "PC": {
+      "etch_length_mm": 21.208326,
+      "vias": 2,
+      "layers": [
+        "B",
+        "In3"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "LPC": {
+      "etch_length_mm": 20.219343,
+      "vias": 2,
+      "layers": [
+        "B",
+        "F",
+        "In2"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "LCLK": {
+      "etch_length_mm": 16.251576,
+      "vias": 3,
+      "layers": [
+        "B",
+        "F",
+        "In2",
+        "In3"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "LX13A": {
+      "etch_length_mm": 2.839949,
+      "vias": 0,
+      "layers": [
+        "F"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "LX13B": {
+      "etch_length_mm": 2.839949,
+      "vias": 0,
+      "layers": [
+        "F"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "LX14": {
+      "etch_length_mm": 3.131371,
+      "vias": 0,
+      "layers": [
+        "B"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    },
+    "LX25": {
+      "etch_length_mm": 3.993747,
+      "vias": 0,
+      "layers": [
+        "B"
+      ],
+      "uncovered_outer_centreline_mm": 0.0
+    }
+  },
+  "coverage_scope": "Projection onto filled In1/In4 ground. Same-net transition disk r0.403 excluded. Inner-layer track portions not assessed by this metric.",
+  "tab_runs": [
+    [
+      "RAW",
+      -14.5
+    ],
+    [
+      "GND",
+      14.5
+    ]
+  ],
+  "input_files": {
+    "Tables/E15-copper.json": "2218474c72d38425579f6f94b8155cf4aee63a9eda3474d1e1a42adcdb75f7f8",
+    "KiCad/E15/E15.kicad_pcb": "b5d7f697557253c82e88ff575733feb4ccf2d7ca883f541dc09082fb69f0d7d9"
+  },
+  "interfaces": {
+    "J60.1": "ENC_B",
+    "J60.2": "GND",
+    "J60.3": "ENC_A",
+    "J60.4": "GND",
+    "J60.5": "MIDDLE",
+    "J60.6": "GND",
+    "J51.1": "-",
+    "J51.2": "GND",
+    "J51.3": "3V3",
+    "J51.4": "3V3",
+    "J51.5": "GND",
+    "J51.6": "GND",
+    "J51.7": "IREF",
+    "J51.8": "LCD_CS",
+    "J51.9": "EN",
+    "J51.10": "LCD_DC",
+    "J51.11": "GND",
+    "J51.12": "GND",
+    "J51.13": "LCD_CLK",
+    "J51.14": "LCD_DAT",
+    "J51.15": "GND",
+    "J51.16": "GND",
+    "J51.17": "GND",
+    "J51.18": "GND",
+    "J51.19": "GND",
+    "J51.20": "GND",
+    "J51.21": "COMH",
+    "J51.22": "VPP",
+    "J51.23": "-",
+    "J44.1": "BACK",
+    "J44.2": "GND",
+    "J44.3": "FORWARD",
+    "J55.1": "STATUS_A",
+    "J55.2": "GND"
+  },
+  "charge_constraints": {
+    "VSET_nominal_V": 4.1,
+    "VSET_regulation_max_V": 4.1328,
+    "screen_cold_ohm_min": 32000,
+    "screen_hot_ohm_max": 4400,
+    "TS_0_min_V": 1.104262,
+    "TS_45_max_V": 0.172458,
+    "TS_margin_mV": [
+      14.262,
+      3.542
+    ],
+    "note": "Resistance requirements at pack connector. TI bounds at steady state, R41/R46 initial tolerance. Verify completed packs and thermal response in hardware.",
+    "U10": {
+      "Imin_mA": 52.417,
+      "Ityp_mA": 58.824,
+      "Imax_mA": 65.359,
+      "nominal_C": 0.1961
+    },
+    "U15": {
+      "Imin_mA": 52.417,
+      "Ityp_mA": 58.824,
+      "Imax_mA": 65.359,
+      "nominal_C": 0.3676
+    }
+  }
+}

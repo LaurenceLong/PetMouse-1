@@ -1,0 +1,99 @@
+{
+  "scope": "Analytical limits only. Model ignores dynamic resistance, contact bounce, self-heating, reset transients and leakage outside the stated assumptions. No measured results.",
+  "references": [
+    "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+    "https://www.ti.com/lit/ds/symlink/ina190.pdf",
+    "https://www.ti.com/lit/ds/symlink/tlv803e.pdf",
+    "https://www.analog.com/media/en/technical-documentation/data-sheets/DS2413.pdf"
+  ],
+  "U2": {
+    "part": "TPS2553DBVR-1",
+    "limit_ohm": 150000,
+    "tolerance_pct": 1,
+    "source": "TI TPS255x equations 1 through 3. R in kilohms.",
+    "estimated_min_nom_max_mA": [
+      153.68,
+      179.17,
+      208.895
+    ],
+    "fault_deglitch_overcurrent_ms": [
+      3,
+      7.5,
+      11
+    ]
+  },
+  "weak_path": {
+    "test_VBUS_V": [
+      5.01,
+      5.05
+    ],
+    "assumed_PD0_high_V": [
+      4.9,
+      5.05
+    ],
+    "R10_ohm": [
+      1485,
+      1515
+    ],
+    "R98_ohm": [
+      21.78,
+      22.22
+    ],
+    "series_to_U18_ohm": [
+      1506.78,
+      1537.22
+    ],
+    "max_short_mA": 3.4006734006734005,
+    "after_latch": {
+      "method": "KCL at RAW. Branches through R10 to PD0, R14 to ground, R4 via VBE plus PIOA, and R5 via saturated Q10. Lower end uses reset clamped to ground. Upper end uses R5 plus R6.",
+      "assumed_R4_plus_PIO_drop_V": [
+        0.45,
+        1.32
+      ],
+      "assumed_Q10_CE_V": [
+        0,
+        0.4
+      ],
+      "other_load_uA": [
+        0,
+        72
+      ],
+      "estimated_RAW_V": [
+        4.013558033479784,
+        4.476083660435886
+      ],
+      "min_nominal_falling_corner_gap_V": 0.06131633956411431,
+      "note": "Check effective GPIO drive, PNP operation, the extra drop to U18, decoupling, contact resistance and line rise experimentally. No tolerance sign-off."
+    }
+  },
+  "U19": {
+    "part": "TLV803EB46DCKR",
+    "falling_V": [
+      4.5374,
+      4.63,
+      4.7226
+    ],
+    "rising_high_screen_V": 4.793438999999999,
+    "headroom_from_5p01_V": 0.21656100000000045,
+    "release_typ_us": 40,
+    "scope": "At the datasheet test conditions only. Verify timing at actual overdrive."
+  },
+  "U3": {
+    "part": "INA190A2IDCKR",
+    "shunt_ohm": 0.33,
+    "gain": 50,
+    "adc_reference_V": 5.03,
+    "count_per_mA": 3.3557654075546717,
+    "detached_100k_counts": 0.16879499999999997,
+    "current_per_count_mA": 0.29799460884504875,
+    "r30_only_counts_at_4p8_BUS": 10.738449304174951,
+    "trip_505_counts_mA": 150.48727746674962,
+    "qualify_6_counts_mA": 1.7879676530702926,
+    "shunt_drop_at_150mA_mV": 49.5
+  },
+  "chargers": {
+    "typ_mA": 117.6470588235294,
+    "max_mA": 130.718954248366,
+    "scope": "Both programmed currents together, excluding operating loads and voltage losses. Check cell limits and actual inrush."
+  }
+}

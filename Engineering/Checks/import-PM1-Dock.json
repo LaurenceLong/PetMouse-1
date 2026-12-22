@@ -1,0 +1,24 @@
+{
+ "file": "PM1-Dock.step",
+ "sha256": "24bd62db004c667ab36ea64070eddc9c446be8d8928f0983b8c0552560b801eb",
+ "source_solids": 352,
+ "step_solids": 352,
+ "source_bbox": [
+  -35.9,
+  -103.1,
+  -0.0,
+  35.9,
+  -58.7,
+  11.2
+ ],
+ "step_bbox": [
+  -35.9,
+  -103.1,
+  -0.0,
+  35.9,
+  -58.7,
+  11.2
+ ],
+ "valid_shape": true,
+ "invalid_solids": []
+}

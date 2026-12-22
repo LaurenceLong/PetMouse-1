@@ -1,0 +1,24 @@
+{
+ "file": "Length-study-50mm.step",
+ "sha256": "50665a35c117730284d8cc618040c409f044b1312166e00f98fb265e0f0ceab6",
+ "source_solids": 115,
+ "step_solids": 115,
+ "source_bbox": [
+  -7.135,
+  35.10876,
+  4.18,
+  7.135,
+  56.17,
+  20.51
+ ],
+ "step_bbox": [
+  -7.135,
+  35.10876,
+  4.18,
+  7.135,
+  56.17,
+  20.51
+ ],
+ "valid_shape": true,
+ "invalid_solids": []
+}

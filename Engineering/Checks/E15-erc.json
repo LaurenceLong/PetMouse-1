@@ -1,0 +1,80 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T21:47:01",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/83943523-6007-5c16-8732-1589c1a868dc",
+            "violations": []
+        },
+        {
+            "path": "/01 Mouse and radio/",
+            "uuid_path": "/83943523-6007-5c16-8732-1589c1a868dc/381b663a-dea9-5450-9ff7-f1868d245ff7",
+            "violations": []
+        },
+        {
+            "path": "/02 Keys and grip/",
+            "uuid_path": "/83943523-6007-5c16-8732-1589c1a868dc/3b336f10-155b-5f29-919a-faecb41ea28c",
+            "violations": []
+        },
+        {
+            "path": "/03 Optical engine/",
+            "uuid_path": "/83943523-6007-5c16-8732-1589c1a868dc/28c9b6b7-7de4-5fb5-886d-00b9c43a3ff4",
+            "violations": []
+        },
+        {
+            "path": "/04 Infrared/",
+            "uuid_path": "/83943523-6007-5c16-8732-1589c1a868dc/d9140ec7-7662-54fe-b994-059c45c007d2",
+            "violations": []
+        },
+        {
+            "path": "/05 USB and contact dock/",
+            "uuid_path": "/83943523-6007-5c16-8732-1589c1a868dc/39b1b595-9ebd-57d5-aafd-69930c3922cd",
+            "violations": []
+        },
+        {
+            "path": "/06 Battery and always-on/",
+            "uuid_path": "/83943523-6007-5c16-8732-1589c1a868dc/ec73f631-caf6-5ed6-977a-ee9116ae69ed",
+            "violations": []
+        },
+        {
+            "path": "/07 Application power/",
+            "uuid_path": "/83943523-6007-5c16-8732-1589c1a868dc/098ecd37-c792-5e6f-bb11-daa5965e86a3",
+            "violations": []
+        },
+        {
+            "path": "/08 Propulsion/",
+            "uuid_path": "/83943523-6007-5c16-8732-1589c1a868dc/254657c8-e7a0-5231-b7ff-c8e89ba3ddfc",
+            "violations": []
+        },
+        {
+            "path": "/09 ESP32 and radio/",
+            "uuid_path": "/83943523-6007-5c16-8732-1589c1a868dc/6aa49c47-37fb-53aa-98e8-8de16624a637",
+            "violations": []
+        },
+        {
+            "path": "/10 OV5640 interface/",
+            "uuid_path": "/83943523-6007-5c16-8732-1589c1a868dc/b9c2b082-f7aa-572e-adf4-3ced2051e22d",
+            "violations": []
+        },
+        {
+            "path": "/11 OLED interface/",
+            "uuid_path": "/83943523-6007-5c16-8732-1589c1a868dc/8d4b8e20-b944-5c2c-855b-2f4efb805a70",
+            "violations": []
+        },
+        {
+            "path": "/12 Audio/",
+            "uuid_path": "/83943523-6007-5c16-8732-1589c1a868dc/7cc4a857-515c-5beb-bed6-955267b0dec5",
+            "violations": []
+        }
+    ],
+    "source": "E15.kicad_sch"
+}

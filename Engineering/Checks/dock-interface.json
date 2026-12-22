@@ -1,0 +1,114 @@
+{
+  "PM1_crop_xyz": [
+    -18.12,
+    -65.0,
+    0.32,
+    18.12,
+    -57.75,
+    12.57
+  ],
+  "PM1_difference": {
+    "A01": {
+      "bounds": [
+        -18.12,
+        -63.0,
+        1.08,
+        18.12,
+        -57.75,
+        5.65
+      ],
+      "difference_mm3": 0,
+      "volume": 394.3384337702183
+    },
+    "A02": {
+      "bounds": [
+        -18.12,
+        -63.0,
+        5.64998,
+        18.12,
+        -58.08443,
+        12.57
+      ],
+      "difference_mm3": 0,
+      "volume": 364.5114528287407
+    },
+    "E15_W1_Gold": {
+      "bounds": [
+        -16.96,
+        -60.095,
+        7.99,
+        -12.04,
+        -60.08,
+        10.27
+      ],
+      "difference_mm3": 0,
+      "volume": 0.16730013353409678
+    },
+    "E15_W2_Gold": {
+      "bounds": [
+        12.04,
+        -60.095,
+        7.99,
+        16.96,
+        -60.08,
+        10.27
+      ],
+      "difference_mm3": 0,
+      "volume": 0.16730013353409673
+    }
+  },
+  "approach_positions": 11,
+  "blade": {
+    "developed_midline_mm": 31.31982267005777,
+    "elastic_reference_MPa": 109000,
+    "elastic_screen_only_MPa": 83.65998739069651,
+    "elastic_screen_only_N": 0.019077786537029108,
+    "free_X": 15.035000000000158,
+    "height": 1.0,
+    "loaded_X": 14.500109717334377,
+    "loaded_Y": -60.095,
+    "loaded_Z": 9.030000000000001,
+    "material": "CuSn8 strip, temper and finish to be approved",
+    "reference_mm": 14.325000000000001,
+    "stroke_mm": 0.75,
+    "thickness": 0.14
+  },
+  "blade_positions": 11,
+  "checked_pairs": 704,
+  "errors": [],
+  "openings_min_mm": 0.1849999999998655,
+  "parts": {
+    "Contact-free": {
+      "file": "Contact-free.step",
+      "sha256": "abb4eeea92c2b6775cf33a9a5e0999231f630f0c18f293abe52863b62ad36feb",
+      "solids": 4
+    },
+    "Contact-loaded": {
+      "file": "Contact-loaded.step",
+      "sha256": "6e40a8f5ad1ea284584be632715742fbf0bf0149d447c296f50d6809e8aa432d",
+      "solids": 4
+    },
+    "F01_RAW": {
+      "file": "F01_RAW.step",
+      "sha256": "8b5a319bb193b7fe34c5af3476598336b5c20b427dc4dce3e7fad04db889a949",
+      "solids": 1
+    },
+    "F02_GND": {
+      "file": "F02_GND.step",
+      "sha256": "bd0d6f2fcae85cf3542b0f05d99144d72e2490c2cfcd9571d734de29f18fede8",
+      "solids": 1
+    },
+    "F04_Lid": {
+      "file": "F04_Lid.step",
+      "sha256": "9c5f12fce58c8bf8c06dc8739414bf2935a38c384b247f0c9b5a425e6b2b66e6",
+      "solids": 1
+    },
+    "F05_Stop": {
+      "file": "F05_Stop.step",
+      "sha256": "bac39a717893dca17006515aa56b51822f09ceea91b6949f3d6a8fb54a3c01db",
+      "solids": 1
+    }
+  },
+  "scope": "Passive contact cassette only. Source-side control board, supply, cables, clamp hardware, surface finishes and the discovery state machine are excluded. Flat nominal plane. Deformation at constant midline length. Not a fatigue, electrothermal or contact-resistance model.",
+  "source": "R14 mechanical interface. PM1 coincident nose and pads verified by Boolean difference at the specified crop. Dust, time and sample stack-up excluded."
+}

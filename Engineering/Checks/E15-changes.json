@@ -1,0 +1,6 @@
+{
+  "R5": "36k limits the reset clamp load during the discovery phase at W1. R6 remains 100k.",
+  "R30": "1k5 sets a small measurable BUS load after U12 turns on. USB has priority.",
+  "R45": "5k1 avoids the ISET operating region below 50 mA. The drive pack requires written approval for the selected charge rate.",
+  "U19": "TI TLV803EB46DCKR DCK0003A. 4.63 V nominal threshold. Short delay type B. Verify rail margins and timing under the actual source impedance and load. No change to board copper."
+}

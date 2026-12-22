@@ -1,0 +1,188 @@
+{
+  "note": "Nominal swept fit of lower lead regions without battery, then a vertical pack with the ends supported. No simulation of deformation, tooling, open connector flap, plating, foam compression, tape peel or NTC leads.",
+  "profile_holds": [
+    [
+      -6.25,
+      41.89,
+      7.94,
+      6.25,
+      47.75,
+      43.65
+    ],
+    [
+      -8.5,
+      20.02,
+      7.834,
+      8.5,
+      28.484,
+      31.7344
+    ]
+  ],
+  "tests": [
+    {
+      "box": [
+        -18.75,
+        29.0,
+        8.6,
+        16.295,
+        41.5,
+        43.0
+      ],
+      "test": "BAT2_Wrap",
+      "tested": [
+        [
+          "A01",
+          0
+        ],
+        [
+          "E06-held",
+          0
+        ],
+        [
+          "E57-held",
+          0
+        ]
+      ]
+    },
+    {
+      "box": [
+        16.295,
+        29.0,
+        8.6,
+        18.75,
+        41.5,
+        43.0
+      ],
+      "test": "BAT2_End",
+      "tested": [
+        [
+          "A01",
+          0
+        ]
+      ]
+    },
+    {
+      "box": [
+        -17.895,
+        30.065,
+        7.4,
+        17.655,
+        40.435,
+        43.0
+      ],
+      "test": "N04",
+      "tested": [
+        [
+          "A01",
+          0
+        ],
+        [
+          "E15_substrate",
+          0
+        ]
+      ]
+    },
+    {
+      "box": [
+        -6.25,
+        39.24,
+        7.94,
+        6.25,
+        47.75,
+        12.7
+      ],
+      "test": "E06-low-before-battery",
+      "tested": [
+        [
+          "A01",
+          0
+        ]
+      ]
+    },
+    {
+      "box": [
+        -6.25,
+        41.1,
+        7.76,
+        6.25,
+        47.75,
+        7.94
+      ],
+      "test": "E06_PI-before-battery",
+      "tested": [
+        [
+          "A01",
+          0
+        ]
+      ]
+    },
+    {
+      "box": [
+        -5.9,
+        42.6,
+        8.042,
+        5.9,
+        47.75,
+        8.06
+      ],
+      "test": "E06_Contacts-before-battery",
+      "tested": [
+        [
+          "A01",
+          0
+        ]
+      ]
+    },
+    {
+      "box": [
+        -8.5,
+        20.02,
+        7.834,
+        8.5,
+        31.884,
+        14.4
+      ],
+      "test": "E57-low-before-battery",
+      "tested": [
+        [
+          "A01",
+          0
+        ]
+      ]
+    },
+    {
+      "box": [
+        -5.98,
+        20.04,
+        7.938,
+        5.98,
+        29.4,
+        8.118
+      ],
+      "test": "E57_PI-before-battery",
+      "tested": [
+        [
+          "A01",
+          0
+        ]
+      ]
+    },
+    {
+      "box": [
+        -5.65,
+        20.24,
+        7.818,
+        5.65,
+        26.64,
+        7.834
+      ],
+      "test": "E57_Fingers-before-battery",
+      "tested": [
+        [
+          "A01",
+          0
+        ]
+      ]
+    }
+  ]
+}

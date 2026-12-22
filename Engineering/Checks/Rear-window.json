@@ -1,0 +1,160 @@
+{
+  "N13_ring": [
+    6.23,
+    7.18,
+    0.09
+  ],
+  "cone_margin_mm": [
+    [
+      "B03_Mask",
+      0.798908305900493
+    ],
+    [
+      "A02",
+      1.027200525305241
+    ],
+    [
+      "N13",
+      1.050032876256252
+    ],
+    [
+      "A02_Black",
+      1.015142672395984
+    ]
+  ],
+  "edge_round": 0.05,
+  "exit_plane_y": 56.17,
+  "front_vertex": 56.025000000000006,
+  "geometric_cone_deg": 73.0,
+  "glass_thickness": 0.7,
+  "ink_clear_d": 5.62,
+  "interference": [],
+  "optical_axis": [
+    "+Y",
+    0,
+    11.3
+  ],
+  "outer_d_mm": 7.4,
+  "outer_recess_d": 7.5,
+  "physical_margins": [
+    [
+      "E06_Cable",
+      "BAT2_Wrap",
+      0.3808898
+    ],
+    [
+      "E06_Cable",
+      "E57_Film",
+      1.2368006
+    ],
+    [
+      "E06_Cable",
+      "E19",
+      1.3151905
+    ],
+    [
+      "E06_Cable",
+      "A02",
+      0.6462955
+    ],
+    [
+      "E06_Cable",
+      "E27",
+      0.559017
+    ],
+    [
+      "E06_Barrel",
+      "A02",
+      0.3758989
+    ],
+    [
+      "E06_Barrel",
+      "B03_Window",
+      1.13
+    ],
+    [
+      "E06_Barrel",
+      "A02_Black",
+      0.41
+    ],
+    [
+      "E06_VCM",
+      "A02",
+      0.6453182
+    ],
+    [
+      "E06_VCM",
+      "E25",
+      1.24
+    ],
+    [
+      "E06_VCM",
+      "E26",
+      3.46
+    ],
+    [
+      "E06_VCM",
+      "E27",
+      0.1541875
+    ],
+    [
+      "E27",
+      "E25",
+      0.7721264
+    ],
+    [
+      "E27",
+      "E26",
+      2.605
+    ],
+    [
+      "E27",
+      "E15_substrate",
+      0.4080441
+    ],
+    [
+      "E27",
+      "E06_PSA",
+      0.0
+    ],
+    [
+      "B03_Window",
+      "A02",
+      0.05
+    ],
+    [
+      "B03_Window",
+      "E06_Glass",
+      1.275
+    ],
+    [
+      "B03_Window",
+      "B03_Mask",
+      0.0
+    ],
+    [
+      "N13",
+      "A02",
+      0.0
+    ],
+    [
+      "N13",
+      "B03_Mask",
+      0.0
+    ]
+  ],
+  "scope": "Nominal CAD only. External cone from the barrel exit. Full-diameter ray bundle started at recessed glass clips the barrel. Pupil, internal optics, field shading, refraction and tolerances require measurement.",
+  "shell_rays": 1080,
+  "skin_perimeter_y": [
+    58.0,
+    58.0
+  ],
+  "through_bore_d": 6.04,
+  "window_face_y": [
+    58.0,
+    58.0
+  ],
+  "window_grade": "Transparent optical polymer design intent. Optical flatness, AR coating and transmission to be qualified.",
+  "window_rays": 360,
+  "xy_surface_y": 58.0
+}

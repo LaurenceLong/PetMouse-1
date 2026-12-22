@@ -1,0 +1,32 @@
+{
+  "path": "Films/02-Assembly.mp4",
+  "sha256": "85bcaf3494e31fcef1a95b0640bc3123a6645d458b62ccbe96b155221763e15f",
+  "duration_s": 126,
+  "frames": 3024,
+  "full_decode": "OK",
+  "video": "1920 x 1080, 24 fps, H.264, BT.709",
+  "audio": "Original stereo score, AAC 48 kHz",
+  "subtitle": "English WebVTT sidecar",
+  "chapters": [
+    "Inside PM1",
+    "Lower chassis",
+    "Mainboard",
+    "Scroll wheel",
+    "Two gearmotors",
+    "Hubs and tyres",
+    "Carriage",
+    "Springs and tray",
+    "Main pack",
+    "Lock both tails",
+    "Drive pack",
+    "Camera and display",
+    "Upper shell",
+    "Local connections",
+    "Dock cradle",
+    "Controller and contacts",
+    "Contact leads",
+    "Cover and screws",
+    "Unpowered fit",
+    "Final inspection"
+  ]
+}

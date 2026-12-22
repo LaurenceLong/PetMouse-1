@@ -1,0 +1,24 @@
+{
+ "file": "Short-camera-RFQ.step",
+ "sha256": "3b94b3174acc3ca7a90ce302ed559384b69f8b075c51855506879d9fa5aba9cf",
+ "source_solids": 115,
+ "step_solids": 115,
+ "source_bbox": [
+  -7.135,
+  41.89,
+  4.18,
+  7.135,
+  56.17,
+  18.67531
+ ],
+ "step_bbox": [
+  -7.135,
+  41.89,
+  4.18,
+  7.135,
+  56.17,
+  18.67531
+ ],
+ "valid_shape": true,
+ "invalid_solids": []
+}

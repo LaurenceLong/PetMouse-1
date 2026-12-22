@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "filename": "E33.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.125,
+        "min_track_width": 0.14,
+        "min_hole_clearance": 0.2,
+        "min_copper_edge_clearance": 0.2,
+        "min_via_diameter": 0.45,
+        "min_through_hole_diameter": 0.2,
+        "min_via_annular_width": 0.125,
+        "min_hole_to_hole": 0.25
+      },
+      "rule_severities": {
+        "missing_courtyard": "warning",
+        "track_not_centered_on_via": "warning",
+        "footprint_type_mismatch": "warning",
+        "footprint_filters_mismatch": "warning"
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.125,
+        "track_width": 0.18,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.15,
+        "diff_pair_gap": 0.15,
+        "priority": 2147483647
+      }
+    ]
+  },
+  "erc": {
+    "rule_severities": {
+      "single_global_label": "warning",
+      "four_way_junction": "warning",
+      "simulation_model_issue": "warning",
+      "footprint_filter": "warning"
+    }
+  }
+}

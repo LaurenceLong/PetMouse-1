@@ -1,0 +1,7 @@
+* -text
+*.zip binary
+*.png binary
+*.pdf binary
+*.bin binary
+*.step -diff
+*.dxf -diff

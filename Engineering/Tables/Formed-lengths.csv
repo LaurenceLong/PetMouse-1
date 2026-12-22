@@ -1,0 +1,23 @@
+﻿Wire,Start_XYZ_mm,End_XYZ_mm,Model_OD_mm,Centreline_length_mm,Sampled_min_radius_mm,Procurement_and_tooling
+P44-1,"18.57250,-14.20000,13.70000","22.13991,-6.25000,26.02654",0.61,16.46858,2.2653,"Routing reference. Allow for crimp, solder and service travel before cutting."
+P44-2,"18.57250,-15.20000,13.70000","22.13991,-7.85000,26.02654",0.61,16.17393,2.5285,"Routing reference. Allow for crimp, solder and service travel before cutting."
+P44-3,"18.57250,-16.20000,13.70000","22.13991,-9.45000,26.02654",0.61,15.91382,2.3421,"Routing reference. Allow for crimp, solder and service travel before cutting."
+P55-1,"-17.9275,-14.7000,13.7000","0.8000,-9.0534,36.7802",0.61,40.3485,2.0822,"Routing reference. Allow for crimp, solder and service travel before cutting."
+P55-2,"-17.9275,-15.7000,13.7000","-0.8000,-9.0534,36.7802",0.61,38.2969,1.5877,"Routing reference. Allow for crimp, solder and service travel before cutting."
+W7,"18.40000,-28.15000,7.40000","0.00000,18.90000,39.98510",0.61,73.79565,3.5769,"Routing reference. Allow for crimp, solder and service travel before cutting."
+P52-1,"-20.04000,-34.25000,14.70000","-9.16000,-16.75000,26.92000",1.0,29.98803,2.4804,Exposed length. Confirm on the pack assembly drawing.
+P52-2,"-20.04000,-35.50000,14.70000","-7.86000,-16.75000,26.92000",1.0,31.5163,3.4506,Exposed length. Confirm on the pack assembly drawing.
+P52-3,"-20.04000,-36.75000,14.70000","-6.56000,-16.75000,26.92000",1.0,33.34376,4.7007,Exposed length. Confirm on the pack assembly drawing.
+P53-1,"17.4000,22.9375,8.2000","18.7500,33.8900,12.5500",0.61,20.9131,1.9149,Exposed length. Confirm on the pack assembly drawing.
+P53-2,"16.2000,22.9375,8.2000","18.7500,32.7200,12.5500",0.61,18.3762,1.5353,Exposed length. Confirm on the pack assembly drawing.
+P53-3,"15.0000,22.9375,8.2000","18.7500,31.5500,12.5500",0.61,16.0229,0.8043,Exposed length. Confirm on the pack assembly drawing.
+W40,"-10.3600,51.3900,15.3000","-11.7800,48.8300,7.4000",0.496,16.6752,0.3758,"Routing reference. Allow for crimp, solder and service travel before cutting."
+W41,"-11.5400,51.3900,15.3000","-10.2200,48.8300,7.4000",0.496,13.0155,0.3958,"Routing reference. Allow for crimp, solder and service travel before cutting."
+W10,"-16.86000,3.82000,33.05000","-1.95000,-8.34000,7.40000",0.5,47.002433,1.4703,"Prewired motor to PCB. Confirm wire exit, sleeve, stripped ends and travel allowance on samples."
+W11,"-15.56000,3.82000,33.05000","-0.65000,-8.34000,7.40000",0.5,49.625012,1.4741,"Prewired motor to PCB. Confirm wire exit, sleeve, stripped ends and travel allowance on samples."
+W13,"16.86000,-2.28000,33.05000","1.95000,-8.34000,7.40000",0.5,41.230697,1.4699,"Prewired motor to PCB. Confirm wire exit, sleeve, stripped ends and travel allowance on samples."
+W12,"15.56000,-2.28000,33.05000","0.65000,-8.34000,7.40000",0.5,43.743944,1.4698,"Prewired motor to PCB. Confirm wire exit, sleeve, stripped ends and travel allowance on samples."
+W14,"-22.60000,13.30000,11.80000","-26.04000,12.60000,7.40000",0.5,6.94744,1.5067,"Anchor motor and board ends. Check slack, jacket and cut length across full travel."
+W15,"-22.60000,17.30000,11.80000","-26.04000,14.95000,7.40000",0.5,7.94915,1.4287,"Anchor motor and board ends. Check slack, jacket and cut length across full travel."
+E51_Coax,"13.0000,-52.9000,9.2400","19.7601,-29.0000,19.8250",1.13,43.3,3.9811,Manufacturer length 50. Listed value is L1. Do not trim.
+E52_Coax,"-0.22000,37.35000,3.96000","-29.52700,10.82000,20.93000",1.13,93.3,3.4183,Manufacturer length 100. Listed value is L1. Do not trim.

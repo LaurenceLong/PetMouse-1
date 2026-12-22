@@ -1,0 +1,10 @@
+﻿Ref,Quantity,Description,Source_or_process,Model_or_material,Basis,Link
+E60,1,Dock PCBA,Separate board and population,"Two layers, 1.60 FR4",See E60-BOM.csv and the KiCad source. Do not double-count electronic parts.,
+F01,1,RAW formed contact,Custom spring shop,"CuSn8, 0.14 × 1.00 strip","Mirror F02 across X = 0. Qualify root retention, temper and wiping finish.",
+F02,1,Return formed contact,Custom spring shop,"CuSn8, 0.14 × 1.00 strip",See F02-Leaf-free.step. Check bend radii and springback.,
+F04,1,Canopy,Custom,Polymer candidate,"Develop draft, finish, boss pilots, shrinkage and diffuser retention.",
+F05,1,Cradle with integral guide,Custom,Polymer candidate,"Develop tooling, floor interface, wear and leaf retention.",
+F07,2,Formed links,Alpha Wire,2630 BK005,"AWG30, 7/38. Black cable. Mark RAW in red at the fixed end. Use a fixture and qualify termination.",https://www.digikey.com/en/products/detail/alpha-wire/2630-BK005/15194106
+F08,4,Pan head screws,Accu,SHP-M1.6-8-A2,"Ø3.20 head, 1.42 height, 8 under head. Confirm recess and torque. Simplified head drive and thread envelopes.",https://www.accu.co.uk/torx-pan-head-screws/7706-SHP-M1-6-8-A2
+F09,4,Die-cut feet,3M,Bumpon SJ6232,"Black 0.80 roll stock. Two at 25.2 × 10.0 and two at 25.2 × 9.8, R0.93 corners. Confirm adhesive build and compression.",https://www.3m.com/3M/en_US/p/dc/v000270715/
+F10,1,Flush status diffuser,Custom,Optical polymer candidate,Ø1.80 exit and Ø3.10 collar. Check axial light loss and colour against D3.,

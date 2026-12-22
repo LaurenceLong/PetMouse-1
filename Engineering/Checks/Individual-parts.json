@@ -1,0 +1,327 @@
+{
+  "A01": {
+    "digest": "24c480e96946095ea533257a44b051cbd72bd1dc0531bfda8d792368b2dbdf30",
+    "readback_mm": [
+      -34.863,
+      -63.0,
+      1.02,
+      35.10356,
+      58.0,
+      21.26
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 0.0031470850572077325
+  },
+  "A02": {
+    "digest": "2e4321e4d5a1d8359a48f184c0d64facd08514f5e941ddd616ded7468bc69b0b",
+    "readback_mm": [
+      -35.723,
+      -63.0,
+      5.65,
+      35.96356,
+      58.0,
+      42.48403
+    ],
+    "step_solids": 2,
+    "volume_diff_mm3": 0.00869472877093358
+  },
+  "A04": {
+    "digest": "6efc773d12f3049a7b414a85b438b53b5c6e3b88eb6fd5c63837ab8d43958f35",
+    "readback_mm": [
+      24.08381,
+      -19.45,
+      23.80201,
+      29.85965,
+      -8.07,
+      30.37987
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 3.579375677986718e-05
+  },
+  "A05": {
+    "digest": "367d0914ca1631d94845cc8ddc5145fb04f03a5a914d97cc24df7f15517f50a4",
+    "readback_mm": [
+      24.96036,
+      -7.63,
+      24.30915,
+      32.02641,
+      3.75,
+      31.88791
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 2.476375121318597e-05
+  },
+  "A06": {
+    "digest": "f4508572f28786b8971786a79252522bba5733164fbabaa6ddb4eeed88a085be",
+    "readback_mm": [
+      22.04652,
+      -19.45,
+      21.33424,
+      29.3896,
+      3.75,
+      32.29047
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 2.063416104647331e-11
+  },
+  "A08": {
+    "digest": "ff544414fd35dc03b19734f2ef345eccf698ad00df7e09ad043618e36298a615",
+    "readback_mm": [
+      5.08,
+      -55.97,
+      1.2,
+      12.02,
+      -49.03,
+      3.83
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 3.339550858072471e-13
+  },
+  "A10": {
+    "digest": "30d93b0778ed2b7a1c40d3520b2d51b142846f5208e71e66e7c68e4ec5b92e79",
+    "readback_mm": [
+      -3.3,
+      -40.0,
+      16.51,
+      3.3,
+      -20.0,
+      36.51
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 1.6825651982799172e-10
+  },
+  "A14": {
+    "digest": "64d7d15108e876b1ba33cfd4343ee5ce0e9922684790561da4cb4a30545afe87",
+    "readback_mm": [
+      -11.4,
+      -55.75,
+      0.75,
+      2.2,
+      -49.25,
+      4.06
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 2.8563817977556027e-12
+  },
+  "B03": {
+    "digest": "9bfca49c6d1dfbe420be724c1e3b278d94b7202aef286353625f8a98826653f8",
+    "readback_mm": [
+      -3.7,
+      57.29,
+      7.6,
+      3.7,
+      58.0,
+      15.0
+    ],
+    "step_solids": 2,
+    "volume_diff_mm3": 2.5224267119483557e-13
+  },
+  "B04-01": {
+    "digest": "608151e8d00e8130980deca6558787c74ced6b1e0f9888007c05426b02fe283e",
+    "readback_mm": [
+      20.5,
+      -28.9,
+      0.0,
+      27.5,
+      -21.9,
+      1.08
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 1.9895196601282805e-13
+  },
+  "B05": {
+    "digest": "31eaf1dc7983393b9f4ac2b6c2ddc644a1bd8ea1e0f3a4049f851dfab5faee6e",
+    "readback_mm": [
+      -1.71,
+      -15.35,
+      36.1942,
+      1.71,
+      -7.81996,
+      40.23827
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 1.1368683772161603e-11
+  },
+  "B06": {
+    "digest": "a0f554573b315e9b853303f1d1ed00454596f44ed4456d4afc435d0fcfe1ab38",
+    "readback_mm": [
+      -11.78,
+      32.63526,
+      25.26439,
+      11.78,
+      48.07695,
+      36.59824
+    ],
+    "step_solids": 2,
+    "volume_diff_mm3": 1.9127553514408646e-06
+  },
+  "C01-01": {
+    "digest": "fc446276bde7c47393862338b588133acec1f3c5dc0083be38e7c37fda7c68e9",
+    "readback_mm": [
+      24.05,
+      -7.6,
+      1.88,
+      27.05,
+      9.14,
+      18.62
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 5.837819117004983e-11
+  },
+  "D01-01": {
+    "digest": "52967e43a334cb03da8017abb212fab2affe8d9395f0d1aaa98ce93bf04a6f2c",
+    "readback_mm": [
+      24.5,
+      -8.68,
+      0.8,
+      26.6,
+      10.22,
+      19.7
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 9.833911462919787e-12
+  },
+  "E19": {
+    "digest": "4bf2e7cf7210609de558372556f2ab03b2cd116332fe17f6bdd0c82da6322fcf",
+    "readback_mm": [
+      -21.14,
+      25.9456,
+      7.4,
+      21.14,
+      48.63449,
+      37.28237
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 1.1632437235675752e-09
+  },
+  "E25": {
+    "digest": "2c3ca94047999e5305636e0509c4e11f826f90011d5828c830d1330bc62c0aaa",
+    "readback_mm": [
+      -16.41,
+      50.74,
+      2.76,
+      -5.49,
+      54.15,
+      16.76
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 2.554441209667857e-07
+  },
+  "E26": {
+    "digest": "f62bb23e9608967ce95bd958bc7dea4d775aabeb3cb791d9f9471cda2cd37d19",
+    "readback_mm": [
+      7.71,
+      47.52,
+      2.73,
+      10.79,
+      56.3265,
+      12.54
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 8.962968109926805e-07
+  },
+  "E27": {
+    "digest": "bd17a04f9d0992b66f64b5c59eb5d84fb25a03e03f3a7af2a04de629349e903d",
+    "readback_mm": [
+      -5.3,
+      50.41,
+      4.18,
+      5.3,
+      53.39,
+      15.3
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 8.526512829121202e-14
+  },
+  "E53": {
+    "digest": "7f27a26928f3d9e09dd8603fa92e92aa1201075cc247899067176e5f9a5bb044",
+    "readback_mm": [
+      20.46209,
+      -46.78,
+      6.05,
+      28.2735,
+      -10.085,
+      20.78476
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 3.9027440834615845e-08
+  },
+  "K01": {
+    "digest": "c9d60c1d240d2ac30d7c273678a49871fdb3168f12d19c8b2bf595a96506061c",
+    "readback_mm": [
+      -24.29,
+      -7.76,
+      14.1,
+      24.29,
+      18.3,
+      19.66
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 2.6350085136073176e-07
+  },
+  "K02": {
+    "digest": "c040c684161771a09ece95cf5790a9a94e4007a61f2a7d6b87047d3757097774",
+    "readback_mm": [
+      -0.33,
+      13.05,
+      10.1,
+      3.47,
+      17.55,
+      14.6
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 1.1866063687193673e-12
+  },
+  "K03": {
+    "digest": "6d05c8bb8193f89bf2dafc79a540df5194382f5441d0ec073ac1863e78fff399",
+    "readback_mm": [
+      -18.19,
+      -22.27,
+      20.15,
+      18.19,
+      16.655,
+      35.47
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 3.501554601825774e-11
+  },
+  "K04-01": {
+    "digest": "f2dcce4ed12ba5cb4105ad86282f13a1384779dd031ef686936e74a7f7a4558a",
+    "readback_mm": [
+      21.17,
+      -8.03,
+      5.89,
+      22.87,
+      9.57,
+      19.33
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 3.1441516057384433e-13
+  },
+  "N13": {
+    "digest": "a00e6cc047904076e0d1d178b07670d4d7ff4747fd2312b9e4fe737189ba0bbc",
+    "readback_mm": [
+      -3.59,
+      57.2,
+      7.71,
+      3.59,
+      57.29,
+      14.89
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 4.1300296516055823e-14
+  },
+  "S11-1": {
+    "digest": "3b3d3c3bc615f57058f85e987fb1975cd2781a105b886932450ee6a8e2700b2a",
+    "readback_mm": [
+      -9.46,
+      -6.51,
+      18.05,
+      -6.93999,
+      -3.99,
+      21.24996
+    ],
+    "step_solids": 1,
+    "volume_diff_mm3": 1.8030021919912542e-13
+  }
+}

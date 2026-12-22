@@ -1,0 +1,24 @@
+{
+ "file": "F10-Diffuser.step",
+ "sha256": "5681fab3c4cd926248e88069250f818920dee8f8a16a2753ee94c0033a9c871e",
+ "source_solids": 1,
+ "step_solids": 1,
+ "source_bbox": [
+  -1.55,
+  -84.5,
+  6.17,
+  1.55,
+  -81.4,
+  11.2
+ ],
+ "step_bbox": [
+  -1.55,
+  -84.5,
+  6.17,
+  1.55,
+  -81.4,
+  11.2
+ ],
+ "valid_shape": true,
+ "invalid_solids": []
+}

@@ -1,0 +1,65 @@
+{
+  "E11": {
+    "named_pads": 2,
+    "netlist_pads": 2,
+    "components_and_features": 2,
+    "scheduled_components": 0,
+    "net_errors": 0,
+    "part_errors": 0,
+    "order_errors": 0
+  },
+  "E15": {
+    "named_pads": 907,
+    "netlist_pads": 907,
+    "components_and_features": 280,
+    "scheduled_components": 248,
+    "net_errors": 0,
+    "part_errors": 0,
+    "order_errors": 0
+  },
+  "E20": {
+    "named_pads": 11,
+    "netlist_pads": 11,
+    "components_and_features": 5,
+    "scheduled_components": 2,
+    "net_errors": 0,
+    "part_errors": 0,
+    "order_errors": 0
+  },
+  "E21": {
+    "named_pads": 13,
+    "netlist_pads": 13,
+    "components_and_features": 3,
+    "scheduled_components": 3,
+    "net_errors": 0,
+    "part_errors": 0,
+    "order_errors": 0
+  },
+  "E33": {
+    "named_pads": 4,
+    "netlist_pads": 4,
+    "components_and_features": 3,
+    "scheduled_components": 1,
+    "net_errors": 0,
+    "part_errors": 0,
+    "order_errors": 0
+  },
+  "E57": {
+    "named_pads": 46,
+    "netlist_pads": 46,
+    "components_and_features": 2,
+    "scheduled_components": 0,
+    "net_errors": 0,
+    "part_errors": 0,
+    "order_errors": 0
+  },
+  "E60": {
+    "named_pads": 127,
+    "netlist_pads": 127,
+    "components_and_features": 46,
+    "scheduled_components": 36,
+    "net_errors": 0,
+    "part_errors": 0,
+    "order_errors": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "file": "F04-Canopy.step",
+ "sha256": "3e3c4bc97c018cb322a81801428d264a11d7b518970d5b7fd9c1ee84047b28df",
+ "source_solids": 1,
+ "step_solids": 1,
+ "source_bbox": [
+  -35.9,
+  -103.1,
+  5.415,
+  35.9,
+  -63.6,
+  11.2
+ ],
+ "step_bbox": [
+  -35.9,
+  -103.1,
+  5.415,
+  35.9,
+  -63.6,
+  11.2
+ ],
+ "valid_shape": true,
+ "invalid_solids": []
+}

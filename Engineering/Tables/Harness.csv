@@ -1,0 +1,101 @@
+﻿Origin,Pin,Net,X_mm,Y_mm,Destination,Material,Nominal_length_mm,Assembly_control
+E15.J60.1,1,ENC_B,2.54,-35.67,E21.J61.1,SLW ↔ TSW 2×3,,Pin 1 at +X near the nose. Fit the E21 header on the back. Trim the solder tails.
+E15.J60.2,2,GND,2.54,-33.13,E21.J61.2,SLW ↔ TSW 2×3,,Pin 1 at +X near the nose. Fit the E21 header on the back. Trim the solder tails.
+E15.J60.3,3,ENC_A,0,-35.67,E21.J61.3,SLW ↔ TSW 2×3,,Pin 1 at +X near the nose. Fit the E21 header on the back. Trim the solder tails.
+E15.J60.4,4,GND,0,-33.13,E21.J61.4,SLW ↔ TSW 2×3,,Pin 1 at +X near the nose. Fit the E21 header on the back. Trim the solder tails.
+E15.J60.5,5,MIDDLE,-2.54,-35.67,E21.J61.5,SLW ↔ TSW 2×3,,Pin 1 at +X near the nose. Fit the E21 header on the back. Trim the solder tails.
+E15.J60.6,6,GND,-2.54,-33.13,E21.J61.6,SLW ↔ TSW 2×3,,Pin 1 at +X near the nose. Fit the E21 header on the back. Trim the solder tails.
+E15.J44.1,1,BACK,16.8375,-14.2,E20.W21.1,P44.1 SHR-03V-S-B / SSH-003T-P0.2-H / 2630 BK005,,Solder to lid parts directly. Mark pins after crimping. Use a service bend under the lid and omit intermediate connectors.
+E15.J44.2,2,GND,16.8375,-15.2,E20.W22.1,P44.2 SHR-03V-S-B / SSH-003T-P0.2-H / 2630 BK005,,Solder to lid parts directly. Mark pins after crimping. Use a service bend under the lid and omit intermediate connectors.
+E15.J44.3,3,FORWARD,16.8375,-16.2,E20.W23.1,P44.3 SHR-03V-S-B / SSH-003T-P0.2-H / 2630 BK005,,Solder to lid parts directly. Mark pins after crimping. Use a service bend under the lid and omit intermediate connectors.
+E15.J55.1,1,STATUS_A,-19.6625,-14.7,E33.W32.1,P55.1 SHR-02V-S-B / SSH-003T-P0.2-H / 2630 BK005,,Solder to lid parts directly. Mark pins after crimping. Use a service bend under the lid and omit intermediate connectors.
+E15.J55.2,2,GND,-19.6625,-15.7,E33.W31.1,P55.2 SHR-02V-S-B / SSH-003T-P0.2-H / 2630 BK005,,Solder to lid parts directly. Mark pins after crimping. Use a service bend under the lid and omit intermediate connectors.
+E15.W7.1,1,GRIP,18.4,-28.15,E11.W60.1,2630 BK005,,Keep the single capacitive lead away from motor wires and antennas. Strain-relieve it at the joint.
+E15.J52.1,1,GND,-22.325,-34.25,BAT1.PCM P- shared with thermistor return,P52.1 AGHGH28K305 single-ended lead,,Pack supplier operation. Connect only to protected outputs. Verify polarity and thermistor curve before mating to the board.
+E15.J52.2,2,TS,-22.325,-35.5,BAT1.RT1,P52.2 AGHGH28K305 single-ended lead,,Pack supplier operation. Connect only to protected outputs. Verify polarity and thermistor curve before mating to the board.
+E15.J52.3,3,BAT,-22.325,-36.75,BAT1.PCM P+,P52.3 AGHGH28K305 single-ended lead,,Pack supplier operation. Connect only to protected outputs. Verify polarity and thermistor curve before mating to the board.
+E15.J53.1,1,GND,17.4,18.7625,BAT2.PCM P- shared with thermistor return,P53.1 SACH-003G-P0.2 / 2630 BK005,,Pack supplier operation. Connect only to protected outputs. Verify polarity and thermistor curve before mating to the board.
+E15.J53.2,2,MTS,16.2,18.7625,BAT2.RT2,P53.2 SACH-003G-P0.2 / 2630 BK005,,Pack supplier operation. Connect only to protected outputs. Verify polarity and thermistor curve before mating to the board.
+E15.J53.3,3,MBAT,15,18.7625,BAT2.PCM P+,P53.3 SACH-003G-P0.2 / 2630 BK005,,Pack supplier operation. Connect only to protected outputs. Verify polarity and thermistor curve before mating to the board.
+E15.W10.1,1,A-,-1.95,-8.34,G04-L A-,0714 A captive pair,47.002433,Route lengths apply with wheels retracted. Add separate strip and termination allowances. Confirm left and right motor phasing before securing the service curve.
+E15.W11.1,1,A+,-0.65,-8.34,G04-L A+,0714 A captive pair,49.625012,Route lengths apply with wheels retracted. Add separate strip and termination allowances. Confirm left and right motor phasing before securing the service curve.
+E15.W12.1,1,B-,0.65,-8.34,G04-R B-,0714 A captive pair,43.743944,Route lengths apply with wheels retracted. Add separate strip and termination allowances. Confirm left and right motor phasing before securing the service curve.
+E15.W13.1,1,B+,1.95,-8.34,G04-R B+,0714 A captive pair,41.230697,Route lengths apply with wheels retracted. Add separate strip and termination allowances. Confirm left and right motor phasing before securing the service curve.
+E15.W14.1,1,T+,-26.04,12.6,G10.+,RIC-06GP609-700R captive lead,,"Request the RIC D-shaft variant. Measure wire exit position, slack and starting current. Connect G10 across W14 (T+) and W15 (T-). Keep both leads off ground. Test lift with both wheel drives disabled."
+E15.W15.1,1,T-,-26.04,14.95,G10.−,RIC-06GP609-700R captive lead,,"Request the RIC D-shaft variant. Measure wire exit position, slack and starting current. Connect G10 across W14 (T+) and W15 (T-). Keep both leads off ground. Test lift with both wheel drives disabled."
+E15.W40.1,1,SPK1,-11.78,48.83,E07.+,SP-1003 captive UL1571 AWG34 red,,Original length 65 ± 5. Shorten to suit and strip again. Retain the floating pair. Neither terminal goes to ground.
+E15.W41.1,1,SPK2,-10.22,48.83,E07.−,SP-1003 captive UL1571 AWG34 black,,Original length 65 ± 5. Shorten to suit and strip again. Retain the floating pair. Neither terminal goes to ground.
+E15.J42.2,RF,BLE_RF,13,-54.375,E51 coax centre,1461530050,50,"Terminate shields at both ends. Seat vertically. Do not trim, twist or pull."
+E15.J1.2,RF,ANT,1.255,37.35,E52 coax centre,1461530100,100,"Terminate shields at both ends. Seat vertically. Do not trim, twist or pull."
+E15.J50.1,STROBE,NC,5.75,48.28,E06.1,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.2,GND,GND,5.25,48.28,E06.2,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.3,SIOD,LSDA,4.75,48.28,E06.3,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.4,AVDD,AV28,4.25,48.28,E06.4,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.5,SIOC,LSCL,3.75,48.28,E06.5,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.6,RESETn,CRST,3.25,48.28,E06.6,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.7,VSYNC,LVS,2.75,48.28,E06.7,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.8,PWDN,GND,2.25,48.28,E06.8,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.9,HREF,LHS,1.75,48.28,E06.9,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.10,DVDD,DV_CAM,1.25,48.28,E06.10,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.11,DOVDD,IO18,0.75,48.28,E06.11,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.12,Y9,LY9,0.25,48.28,E06.12,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.13,XCLK,LCLK,-0.25,48.28,E06.13,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.14,Y8,LY8,-0.75,48.28,E06.14,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.15,GND,GND,-1.25,48.28,E06.15,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.16,Y7,LY7,-1.75,48.28,E06.16,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.17,PCLK,LPC,-2.25,48.28,E06.17,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.18,Y6,LY6,-2.75,48.28,E06.18,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.19,Y2,LY2,-3.25,48.28,E06.19,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.20,Y5,LY5,-3.75,48.28,E06.20,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.21,Y3,LY3,-4.25,48.28,E06.21,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.22,Y4,LY4,-4.75,48.28,E06.22,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.23,AF_GND,GND,-5.25,48.28,E06.23,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J50.24,AF_VCC,AV28,-5.75,48.28,E06.24,114993115 captive flex,,Contacts toward +Z and pin 1 at +X. Lens faces aft and tail exits at the upper edge. Verify against MJY5OAF-F3M-V1.
+E15.J51.1,NC,NC,-5.5,18.7875,E57.J71.1,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.1,1,L01,-7.7,30.78,E09.1,ER-OLED0.95-2C panel tail,,Route to J51 NC. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.2,VSS,GND,-5,18.7875,E57.J71.2,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.2,2,L02,-7,30.78,E09.2,ER-OLED0.95-2C panel tail,,Route to J51 VSS. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.3,VDD,3V3,-4.5,18.7875,E57.J71.3,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.3,3,L03,-6.3,30.78,E09.3,ER-OLED0.95-2C panel tail,,Route to J51 VDD. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.4,VDDIO,3V3,-4,18.7875,E57.J71.4,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.4,4,L04,-5.6,30.78,E09.4,ER-OLED0.95-2C panel tail,,Route to J51 VDDIO. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.5,BS1,GND,-3.5,18.7875,E57.J71.5,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.5,5,L05,-4.9,30.78,E09.5,ER-OLED0.95-2C panel tail,,Route to J51 BS1. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.6,BS2,GND,-3,18.7875,E57.J71.6,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.6,6,L06,-4.2,30.78,E09.6,ER-OLED0.95-2C panel tail,,Route to J51 BS2. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.7,IREF,IREF,-2.5,18.7875,E57.J71.7,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.7,7,L07,-3.5,30.78,E09.7,ER-OLED0.95-2C panel tail,,Route to J51 IREF. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.8,CSn,LCD_CS,-2,18.7875,E57.J71.8,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.8,8,L08,-2.8,30.78,E09.8,ER-OLED0.95-2C panel tail,,Route to J51 CSn. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.9,RESn,EN,-1.5,18.7875,E57.J71.9,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.9,9,L09,-2.1,30.78,E09.9,ER-OLED0.95-2C panel tail,,Route to J51 RESn. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.10,DC,LCD_DC,-1,18.7875,E57.J71.10,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.10,10,L10,-1.4,30.78,E09.10,ER-OLED0.95-2C panel tail,,Route to J51 DC. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.11,RW,GND,-0.5,18.7875,E57.J71.11,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.11,11,L11,-0.7,30.78,E09.11,ER-OLED0.95-2C panel tail,,Route to J51 RW. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.12,E,GND,0,18.7875,E57.J71.12,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.12,12,L12,-0,30.78,E09.12,ER-OLED0.95-2C panel tail,,Route to J51 E. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.13,D0,LCD_CLK,0.5,18.7875,E57.J71.13,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.13,13,L13,0.7,30.78,E09.13,ER-OLED0.95-2C panel tail,,Route to J51 D0. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.14,D1,LCD_DAT,1,18.7875,E57.J71.14,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.14,14,L14,1.4,30.78,E09.14,ER-OLED0.95-2C panel tail,,Route to J51 D1. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.15,D2,GND,1.5,18.7875,E57.J71.15,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.15,15,L15,2.1,30.78,E09.15,ER-OLED0.95-2C panel tail,,Route to J51 D2. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.16,D3,GND,2,18.7875,E57.J71.16,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.16,16,L16,2.8,30.78,E09.16,ER-OLED0.95-2C panel tail,,Route to J51 D3. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.17,D4,GND,2.5,18.7875,E57.J71.17,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.17,17,L17,3.5,30.78,E09.17,ER-OLED0.95-2C panel tail,,Route to J51 D4. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.18,D5,GND,3,18.7875,E57.J71.18,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.18,18,L18,4.2,30.78,E09.18,ER-OLED0.95-2C panel tail,,Route to J51 D5. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.19,D6,GND,3.5,18.7875,E57.J71.19,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.19,19,L19,4.9,30.78,E09.19,ER-OLED0.95-2C panel tail,,Route to J51 D6. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.20,D7,GND,4,18.7875,E57.J71.20,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.20,20,L20,5.6,30.78,E09.20,ER-OLED0.95-2C panel tail,,Route to J51 D7. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.21,VCOMH,COMH,4.5,18.7875,E57.J71.21,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.21,21,L21,6.3,30.78,E09.21,ER-OLED0.95-2C panel tail,,Route to J51 VCOMH. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.22,VCC,VPP,5,18.7875,E57.J71.22,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.22,22,L22,7,30.78,E09.22,ER-OLED0.95-2C panel tail,,Route to J51 VCC. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.J51.23,NC,NC,5.5,18.7875,E57.J71.23,"E57 reinforced end, total 0.30",,J51 bottom contact. Pin 1 toward −X. Insert fully before locking.
+E57.J72.23,23,L23,7.7,30.78,E09.23,ER-OLED0.95-2C panel tail,,Route to J51 NC. Preserve pin order. Use a dedicated 0.70 mm pitch hot-bar fixture.
+E15.W1.1,1,RAW,-14.5,-63.071018,F01 probe and supply contact,Integral outer-layer copper,,Align first. Run the current-limited handshake before the dock enables the main supply.
+E15.W2.1,1,GND,14.5,-63.071018,F02 ground contact,Integral outer-layer copper,,Align first. Run the current-limited handshake before the dock enables the main supply.

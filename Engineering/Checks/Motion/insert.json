@@ -1,0 +1,156 @@
+{
+  "sequence": [
+    "lift",
+    "motor",
+    "wheels",
+    "finish",
+    "cell",
+    "cam"
+  ],
+  "through": "cam",
+  "operations": 120,
+  "bad": [],
+  "validity_mm3": 1e-05,
+  "covered": [
+    "G10_Can",
+    "G10_Planetary",
+    "G10_Output",
+    "K02",
+    "G04-L_Can",
+    "G04-R_Can",
+    "HousingR",
+    "ReverseR",
+    "MotorR",
+    "AxleR",
+    "FeetR",
+    "RimR",
+    "TyreR",
+    "HousingL",
+    "ReverseL",
+    "MotorL",
+    "AxleL",
+    "FeetL",
+    "RimL",
+    "TyreL",
+    "S11-1",
+    "S11-2",
+    "S11-3",
+    "S11-4",
+    "G14-3",
+    "G14-4",
+    "K02_full",
+    "follower under full stroke"
+  ],
+  "measurements": [
+    {
+      "part": "K04-01",
+      "obstacle": "E15_finished#0",
+      "lower_mm": 0.01003,
+      "leaves": 2,
+      "reference": [
+        0.7600500000000001,
+        1.5201000000000002,
+        0.390055,
+        [
+          21.17,
+          9.57,
+          6.780025,
+          21.088565,
+          9.951459,
+          6.780025
+        ]
+      ]
+    },
+    {
+      "part": "K04-02",
+      "obstacle": "E15_finished#0",
+      "lower_mm": 0.0010536,
+      "leaves": 3,
+      "reference": [
+        0.0,
+        0.7600500000000001,
+        0.3810786,
+        [
+          -21.53667,
+          9.563659,
+          7.459904,
+          -21.53667,
+          9.94,
+          7.4
+        ]
+      ]
+    },
+    {
+      "part": "K03",
+      "obstacle": "A10#0",
+      "lower_mm": 0.3446388,
+      "leaves": 6,
+      "reference": [
+        14.3238375,
+        16.3701,
+        1.36777,
+        [
+          0.0,
+          -21.8,
+          34.383131,
+          0.0,
+          -22.786624,
+          33.435836
+        ]
+      ]
+    },
+    {
+      "key": "S11",
+      "proud_mm": 3.58,
+      "need_fixture": true,
+      "bit_d_mm": 2.92
+    },
+    {
+      "item": "N07-1",
+      "landing_gap_mm": 0.0
+    },
+    {
+      "item": "N07-2",
+      "landing_gap_mm": 0.0
+    },
+    {
+      "item": "N07-3",
+      "landing_gap_mm": 0.0
+    },
+    {
+      "angle_deg": 0.0,
+      "travel_mm": 0.0,
+      "follower_gap_mm": 0.0
+    },
+    {
+      "angle_deg": 117.03569178941231,
+      "travel_mm": 0.8,
+      "follower_gap_mm": 1.7763568394002505e-15
+    },
+    {
+      "angle_deg": 145.0,
+      "travel_mm": 0.8,
+      "follower_gap_mm": 0.20053362435894684
+    },
+    {
+      "angle_deg": 180.0,
+      "travel_mm": 0.8,
+      "follower_gap_mm": 0.29999999999999893
+    },
+    {
+      "angle_deg": 215.0,
+      "travel_mm": 0.8,
+      "follower_gap_mm": 0.20053362435894684
+    },
+    {
+      "angle_deg": 242.9643082105877,
+      "travel_mm": 0.8,
+      "follower_gap_mm": 3.552713678800501e-15
+    },
+    {
+      "angle_deg": 360.0,
+      "travel_mm": 0.0,
+      "follower_gap_mm": 0.0
+    }
+  ]
+}

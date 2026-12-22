@@ -1,0 +1,9 @@
+*.kicad_prl
+*-backups/
+~*.lck
+*.rpt
+__pycache__/
+/PM1-Model.html
+/Engineering/Mechanical/PM1.step
+/Engineering/Mechanical/PM1-E15.step
+/Engineering/Dock/Controller/model

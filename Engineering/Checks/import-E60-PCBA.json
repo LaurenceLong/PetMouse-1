@@ -1,0 +1,24 @@
+{
+ "file": "E60-PCBA.step",
+ "sha256": "6209df38794dedc79a5d4d1efd27906911881b63b2f42f890a99eceec5bcdde2",
+ "source_solids": 335,
+ "step_solids": 335,
+ "source_bbox": [
+  -32.0,
+  -102.65,
+  3.75,
+  32.0,
+  -77.25,
+  8.66
+ ],
+ "step_bbox": [
+  -32.0,
+  -102.65,
+  3.75,
+  32.0,
+  -77.25,
+  8.66
+ ],
+ "valid_shape": true,
+ "invalid_solids": []
+}

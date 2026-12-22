@@ -1,0 +1,24 @@
+{
+ "file": "F05-Cradle.step",
+ "sha256": "bf7e7c4652da16e66bc57f5618bd599c4f14222f78f9034f7778441a844ff801",
+ "source_solids": 1,
+ "step_solids": 1,
+ "source_bbox": [
+  -35.9,
+  -103.1,
+  -0.0,
+  35.9,
+  -58.7,
+  9.84
+ ],
+ "step_bbox": [
+  -35.9,
+  -103.1,
+  -0.0,
+  35.9,
+  -58.7,
+  9.84
+ ],
+ "valid_shape": true,
+ "invalid_solids": []
+}

@@ -1,0 +1,183 @@
+{
+  "scope": "Nominal design solids only. Excludes solder fillets, adhesive, screw threads, wire strain, process tolerances and physical wear.",
+  "frame": "mm. Full assembly in PM1 desk coordinates. The seated mouse is at its origin. Positive Y points from the station to the mouse.",
+  "static": {
+    "pairs": 7755,
+    "bbox_candidates": 247,
+    "intersections": [],
+    "min_volume_mm3": 1e-05
+  },
+  "blade_deflection_mm_ymax_mm_hits": [
+    [
+      0.0,
+      -59.344999899999785,
+      0
+    ],
+    [
+      0.075,
+      -59.41999989999968,
+      0
+    ],
+    [
+      0.15,
+      -59.494999899999804,
+      0
+    ],
+    [
+      0.225,
+      -59.569999899999694,
+      0
+    ],
+    [
+      0.3,
+      -59.644999900000016,
+      0
+    ],
+    [
+      0.375,
+      -59.71999990000022,
+      0
+    ],
+    [
+      0.45,
+      -59.794999899999674,
+      0
+    ],
+    [
+      0.525,
+      -59.869999900000074,
+      0
+    ],
+    [
+      0.6,
+      -59.94499990000032,
+      0
+    ],
+    [
+      0.675,
+      -60.01999989999976,
+      0
+    ],
+    [
+      0.75,
+      -60.094999899999884,
+      0
+    ]
+  ],
+  "nose_vs_interface_coupon": {
+    "shoe": {
+      "crop": [
+        -35.94,
+        -63.59,
+        -1.0,
+        35.94,
+        -58.0,
+        15.0
+      ],
+      "delta_mm3": 0
+    }
+  },
+  "board_lift_mm_hits": [
+    [
+      0.02,
+      0
+    ],
+    [
+      0.18,
+      0
+    ],
+    [
+      0.6,
+      0
+    ],
+    [
+      1.55,
+      0
+    ],
+    [
+      2.5,
+      0
+    ],
+    [
+      3.25,
+      0
+    ],
+    [
+      4.0,
+      0
+    ],
+    [
+      5.8,
+      0
+    ],
+    [
+      6.4,
+      0
+    ],
+    [
+      7.0,
+      0
+    ]
+  ],
+  "cover_lift_mm_hits": [
+    [
+      0.05,
+      0
+    ],
+    [
+      0.35,
+      0
+    ],
+    [
+      0.9,
+      0
+    ],
+    [
+      1.7,
+      0
+    ],
+    [
+      2.25,
+      0
+    ],
+    [
+      3.35,
+      0
+    ],
+    [
+      4.5,
+      0
+    ],
+    [
+      5.0,
+      0
+    ]
+  ],
+  "links": {
+    "centerline_mm": 9.271082104329098,
+    "exposed_blade_mm": 1.39,
+    "exposed_board_mm": 3.041,
+    "arc_radius": 1.9,
+    "angle_deg": 60.0,
+    "bend_starts_at_y": -74.45647552145626
+  },
+  "usb": {
+    "shell_width_mm": 8.94,
+    "shell_height_mm": 3.16,
+    "window_width_mm": 9.26,
+    "window_height_mm": 3.48,
+    "nominal_edge_gap_mm": 0.16,
+    "face_recess_mm": 0.45
+  },
+  "mounting": {
+    "stand_tops_mm": 3.776,
+    "pcb_top_mm": 5.35,
+    "board_catch_mm": 5.415,
+    "plated_face_land_mm": 0.026,
+    "hole_d_mm": 2.76,
+    "pilot_d_mm": 2.48,
+    "transverse_float_per_side_mm": 0.14,
+    "vertical_retention_gap_mm": 0.091,
+    "usb_vertical_recheck": "Compare tolerance stack to 0.16 mm nominal. Measure before tooling."
+  }
+}
